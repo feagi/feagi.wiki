@@ -34,4 +34,4 @@ FEAGI Wiki page is for housing internal processes and documentation related to F
 
 Due to the security considerations, working with the Neuraville private repositories on GitHub requires additional steps. Refer to [Internal Deployment Guide](https://github.com/Neuraville/feagi/wiki/Deployment-Guide) for details.
 
-Details around best practices for development and maintenance of FEAGI can be found under [Internal Developer Guide](https://github.com/Neuraville/feagi/wiki/Developer-Guide). 
+Details around best practices for development and maintenance of FEAGI can be found under [Internal Developer Guide](https://github.com/feagi/feagi/wiki/Developer-Guide). 
