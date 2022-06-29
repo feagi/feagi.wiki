@@ -1,4 +1,34 @@
-# Using Default gazebo parameters
-## How to add objects, rotate objects, move objects, follow an object, etc.
-# How to customize components of gazebo
-Currently requires back end code modification. APIs coming soon.
+Embodiment is essential to testing the functionality of brain circuitry, whether artificial or not. FEAGI provides users the option of using a physical or simulated embodiment. This page will focus on the simulated embodiment. For information regarding physical embodiment, click [here](insert link).
+
+# Simulation Environment Features
+FEAGI currently supports integration with Gazebo, which is a simulation tool ...
+Features of Gazebo:
+* Integration with ROS
+* Real time ___
+* Supports user interaction with the environment and objects within the environment
+
+# How to interact with Gazebo
+For those who are unfamiliar navigating in gazebo, here are the most important controls. 
+* Scroll up: zoom in
+* Scroll down: zoom out
+* click and drag: move view left forward and backward
+* shift click and grad: rotate
+* Have the camera to follow the robot: Right click on the robot and select follow
+* To move the robot select this icon. and drag the arrows in the x,y,z planes
+* To rotate the robot select this icon. drag the line in the x,y,z plane
+
+** link to video in neuravault that displays gazebo's controls **
+
+# Default settings in FEAGI
+All of the settings in gazebo regarding the type, weight, size, location, sensors of the robot can all be changed. Currently, these defaults are not parameterized, but will be soon. To change these variables to fit individual needs, please refer to the [developer guide]() for more information.  
+**Current Presets**
+* The selected map of the environment gets automatically reloaded when the robot leaves the boundaries
+* The endplate containing the three IR sensors is extended slightly in front of the robot.
+* There are no walls in our environment so the robot can move forever
+
+# Modification of the Environment
+## Changing the map
+## Changing the robot
+## Changing the laws of physics
+
+
