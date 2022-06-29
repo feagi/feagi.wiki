@@ -1,8 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="00a10298-d16d-4f1c-9a6d-decbc03b9c28" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" />
+    <list default="true" id="00a10298-d16d-4f1c-9a6d-decbc03b9c28" name="Changes" comment="FEAGI Wiki">
+      <change beforePath="$PROJECT_DIR$/Creating-your-own-genome copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Deployment-(for-the-public) copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Deployment-Guide-(Internal-Only) copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Developer-Guide-(Internal-Only) copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Gazebo copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Genome-Blueprint copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Grafana copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Stimulation-Protocols copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Synaptic-Connectivity-Rules copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/System-Overview copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Terminology copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tools copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tutorials copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Virtual-Simulation copy.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar copy.md" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,8 +57,16 @@
       <option name="presentableId" value="Default" />
       <updated>1656528485012</updated>
       <workItem from="1656528486174" duration="667000" />
-      <workItem from="1656529164551" duration="615000" />
+      <workItem from="1656529164551" duration="939000" />
     </task>
+    <task id="LOCAL-00001" summary="FEAGI Wiki">
+      <created>1656530042731</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1656530042731</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -60,5 +82,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="FEAGI Wiki" />
+    <option name="LAST_COMMIT_MESSAGE" value="FEAGI Wiki" />
   </component>
 </project>
