@@ -1,6 +1,6 @@
 Embodiment is essential to testing the functionality of brain circuitry, whether artificial or not. FEAGI provides users the option of using a physical or simulated embodiment. This page will focus on the simulated embodiment. For information regarding physical embodiment, click [here](insert link).
 
-# Introduction to Gazebo
+# Introduction to Gazebo (Beginners Start Here)
 ## Simulation Environment Features
 FEAGI currently supports integration with Gazebo, which is a simulation tool ...
 Features of Gazebo:
@@ -17,6 +17,7 @@ For those who are unfamiliar navigating in gazebo, here are the most important c
 * Have the camera to follow the robot: Right click on the robot and select follow
 * To move the robot select this icon. and drag the arrows in the x,y,z planes
 * To rotate the robot select this icon. drag the line in the x,y,z plane
+
 
 ** link to video in neuravault that displays gazebo's controls **
 
