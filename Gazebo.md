@@ -1,13 +1,14 @@
 Embodiment is essential to testing the functionality of brain circuitry, whether artificial or not. FEAGI provides users the option of using a physical or simulated embodiment. This page will focus on the simulated embodiment. For information regarding physical embodiment, click [here](insert link).
 
-# Simulation Environment Features
+# Introduction to Gazebo
+## Simulation Environment Features
 FEAGI currently supports integration with Gazebo, which is a simulation tool ...
 Features of Gazebo:
 * Integration with ROS
 * Real time ___
 * Supports user interaction with the environment and objects within the environment
 
-# How to interact with Gazebo
+## How to interact with Gazebo
 For those who are unfamiliar navigating in gazebo, here are the most important controls. 
 * Scroll up: zoom in
 * Scroll down: zoom out
@@ -19,15 +20,14 @@ For those who are unfamiliar navigating in gazebo, here are the most important c
 
 ** link to video in neuravault that displays gazebo's controls **
 
-# Default settings in FEAGI
+## Default settings in FEAGI
 All of the settings in gazebo regarding the type, weight, size, location, sensors of the robot can all be changed. Currently, these defaults are not parameterized, but will be soon. To change these variables to fit individual needs, please refer to the [developer guide]() for more information.  
 **Current Presets**
 * The selected map of the environment gets automatically reloaded when the robot leaves the boundaries
 * The endplate containing the three IR sensors is extended slightly in front of the robot.
 * There are no walls in our environment so the robot can move forever
 
-# Advanced Settings
-# **Creating a Robot Simulation Using ROS2 and Gazebo**
+# Advanced Gazebo Information: Creating a Robot Simulation Using ROS2 and Gazebo
 
 - [Creating a Robot Simulation Using ROS2 and Gazebo](#creating-a-robot-simulation-using-ros2-and-gazebo)
   * [Introduction](#introduction)
@@ -57,16 +57,16 @@ All of the settings in gazebo regarding the type, weight, size, location, sensor
 - [Troubleshooting](#troubleshooting)
 
 &nbsp;
-# **Introduction**
+## **Introduction**
 This tutorial provides guidance for creating and deploying a virtual robot controlled by FEAGI in a Gazebo simulation environment. 
 
-## Requirements:
+### Requirements:
 1. ROS2 Foxy
 2. Ignition Gazebo Citadel
 3. Python (3.8)
 4. Linux
 
-## Create a workspace
+### Create a workspace
 <details>
 <summary> Click here to see detailed steps </summary>
 
@@ -208,7 +208,7 @@ This tutorial provides guidance for creating and deploying a virtual robot contr
 </details>
 
 &nbsp;
-## Getting started with the simulation
+### Getting started with the simulation
 <details>
 <summary> Click here to see detailed steps </summary>
 
@@ -257,7 +257,7 @@ To start with create your own robot inside your workspace:
 </details>
 
 &nbsp;
-## Create a bridge between ROS2 and Gazebo
+### Create a bridge between ROS2 and Gazebo
 <details>
 <summary> Click here to see detailed steps </summary>
 
@@ -420,7 +420,7 @@ The output of the previous command should be similar to:
 </details>
 
 &nbsp;
-## Control the model using Python
+### Control the model using Python
 <details>
 <summary> Click here to see detailed steps </summary>
 
@@ -467,8 +467,8 @@ The robot should move forward and backward indefinitely due to the lack of mass 
 </details>
 
 &nbsp;
-# **Customization**
-## Adding images to the simulation:
+## **Customization**
+### Adding images to the simulation:
 <details>
   <summary>Click here to see detailed steps</summary>
 
@@ -491,7 +491,7 @@ the image (`floor.png`) is located in `/freenove_4wd_car_description/models/sdf/
 </details>
 
 &nbsp;
-## Adding wheels:
+### Adding wheels:
 <details>
   <summary>Click here to see detailed steps</summary>
 The existing model uses four wheels: front_left, front_right, rear_left, and rear_right, which correspond to /M0, /M1, /M2, and /M3 ROS2 topics. The joint controller plugin
@@ -512,7 +512,7 @@ More information on the joint controller and its parameters can be found [here](
 </details>
 
 &nbsp;
-## Adding sensors:
+### Adding sensors:
 <details>
   <summary>Click here to see detailed steps</summary>
 
@@ -528,7 +528,7 @@ INSERT IMAGES
 </details>
 
 &nbsp;
-## Create topics in SDF for ROS2
+### Create topics in SDF for ROS2
 <details>
   <summary>Click here to see detailed steps</summary>
 
@@ -573,8 +573,8 @@ INSERT IMAGES
 </details>
 
 &nbsp;
-# **Smart Car Model**
-## Running natively
+## **Smart Car Model**
+### Running natively
 <details>
   <summary>Click here to see detailed steps</summary>
 
@@ -592,7 +592,7 @@ To control using Python, run the following commands in a new terminal:
 </details>
 
 &nbsp;
-## Running in container
+### Running in container
 <details>
   <summary>Click here to see detailed steps</summary>
 
@@ -605,8 +605,8 @@ To control using Python, run the following commands in a new terminal:
 </details>
 
 &nbsp;
-# **More information**
-## Models
+## **More information**
+### Models
 <details>
   <summary>Click here for more information</summary>
 
@@ -617,7 +617,7 @@ This model was designed to functionally resemble the [Freenove 4wd smart car](ht
 </details>
 
 &nbsp;
-## FEAGI, ROS2 and Gazebo networking
+### FEAGI, ROS2 and Gazebo networking
 <details>
   <summary>Click here for more information</summary>
 
@@ -627,39 +627,39 @@ The following diagram illustrates how the services are connected:
 </details>
 
 &nbsp;
-# **References**
+## **References**
 <details>
 <summary>Click here to see the guide references</summary>
 
-## Create a workspace
+### Create a workspace
 1. [Creating your first ROS 2 package using Foxy](https://docs.ros.org/en/foxy/Tutorials/Creating-Your-First-ROS2-Package.html)
 2. [Writing a simple publisher and subscriber (Python)](https://docs.ros.org/en/foxy/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html)
 3. [Create a ROS2 package for Both Python and Cpp Nodes](https://roboticsbackend.com/ros2-package-for-both-python-and-cpp-nodes/)
 
-## Getting started with the simulation
+### Getting started with the simulation
 1. [SDF world](https://ignitionrobotics.org/docs/citadel/sdf_worlds)
 2. [SDF model](https://ignitionrobotics.org/docs/citadel/building_robot)
 3. [Plugins for Foxy](https://github.com/ignitionrobotics/ros_ign/tree/foxy/ros_ign_gazebo_demos)
 4. [Basic launch file on ROS2](https://docs.ros.org/en/foxy/Tutorials/Launch-Files/Creating-Launch-Files.html)
 5. [List of detailed plugins](https://ignitionrobotics.org/api/gazebo/4.1/namespaceignition_1_1gazebo_1_1systems.html)
 
-## Create a bridge between ROS2 and Gazebo
+### Create a bridge between ROS2 and Gazebo
 1. [Basic launch file on ROS2](https://docs.ros.org/en/foxy/Tutorials/Launch-Files/Creating-Launch-Files.html)
 2. [ROS2 data type list](https://github.com/ros2/common_interfaces/tree/foxy)
 3. [IGN Citadel data type list](https://ignitionrobotics.org/api/msgs/1.0/namespaceignition_1_1msgs.html) 
 
-## Control the model using Python
+### Control the model using Python
 1. [Writing a simple publisher and subscriber (Python)](https://docs.ros.org/en/foxy/Tutorials/Writing-A-Simple-Py-Publisher-And-Subscriber.html)
 2. [Python3](https://www.w3schools.com/python/)
 3. [Ign topics](https://ignitionrobotics.org/docs/citadel/moving_robot)
 
-## FEAGI
+### FEAGI
 1. [More information about FEAGI](https://github.com/feagi/feagi)
 
 </details>
 
 &nbsp;
-# **Troubleshooting**
+## **Troubleshooting**
 <details>
 <summary>Click here to expand the troubleshooting section</summary>
 
