@@ -21,7 +21,6 @@
 * [Interpreting a Genome]()  
 * [Editing a genome]()  
 * [Defining Synapses](https://github.com/feagi/feagi/wiki/Synaptic-Connectivity-Rules)  
-* [Using the APIs]()  
 
 ## Developer's Guide
 
