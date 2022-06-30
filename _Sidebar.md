@@ -11,7 +11,7 @@
   * [godot](https://github.com/feagi/feagi/wiki/Godot)   
   * [grafana](https://github.com/feagi/feagi/wiki/Grafana)  
   * [gazebo](https://github.com/feagi/feagi/wiki/Gazebo)  
-  * [syn_vis]()  
+  * [syn_vis](https://github.com/feagi/feagi/wiki/Visualizing-Synapses)  
   * [stimulation]()  
   * [shock]()  
 
