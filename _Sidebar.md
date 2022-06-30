@@ -6,7 +6,7 @@
 # Using the Platform
 * [Deployment Guide](https://github.com/feagi/feagi/wiki/Deployment-(for-the-public))  
 * [Introductory Tutorials](https://github.com/feagi/feagi/wiki/Tutorials)  
-* [Using the APIs]()  
+* [Using the APIs](https://github.com/feagi/feagi/wiki/APIs)  
 * [Brain Visualization and Embodiment Tools](https://github.com/feagi/feagi/wiki/Tools)
   * [godot](https://github.com/feagi/feagi/wiki/Godot)   
   * [grafana](https://github.com/feagi/feagi/wiki/Grafana)  
