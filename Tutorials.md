@@ -1,7 +1,7 @@
 These tutorials are intended to provide an introduction to some of the most important features in FEAGI. All tutorials assume you have already cloned the GitHub repository. If you haven't done that yet, please follow [these](https://github.com/feagi/feagi/wiki/Deployment-(for-the-public)) instructions.
 
 # Tutorial 1: Getting started with FEAGI
-This tutorial will detail everything needed to get feagi up and running. First we will review launching the gui, how to load a genome, and review some of the terminology used across the platform and throughout the documentation. 
+This tutorial will detail everything needed to get feagi up and running. First we will review launching the gui, how to load a genome, and review some of the terminology used across the platform and throughout the documentation. VIDEO COMING SOON
 ## Launching the GUI
 1. If you haven't yet cloned and built the feagi repository, please follow the instructions listed here
 2. In the command line, navigate to the feagi folder on your local device.
