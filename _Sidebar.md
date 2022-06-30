@@ -8,7 +8,7 @@
 * [Introductory Tutorials](https://github.com/feagi/feagi/wiki/Tutorials)  
 * [Using the APIs]()  
 * [Brain Visualization and Embodiment Tools](https://github.com/feagi/feagi/wiki/Tools)
-  * [godot]()   
+  * [godot](https://github.com/feagi/feagi/wiki/Godot)   
   * [grafana](https://github.com/feagi/feagi/wiki/Grafana)  
   * [gazebo]()  
   * [syn_vis]()  
