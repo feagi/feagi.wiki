@@ -10,7 +10,7 @@
 * [Brain Visualization and Embodiment Tools](https://github.com/feagi/feagi/wiki/Tools)
   * [godot](https://github.com/feagi/feagi/wiki/Godot)   
   * [grafana](https://github.com/feagi/feagi/wiki/Grafana)  
-  * [gazebo]()  
+  * [gazebo](https://github.com/feagi/feagi/wiki/Gazebo)  
   * [syn_vis]()  
   * [stimulation]()  
   * [shock]()  
