@@ -22,7 +22,7 @@ Here are some key highlights of the framework differentiating it from others:
 
 &nbsp;
 # Deployment
-For deployment instructions, please refer to the ***[Deployment Guide](./DEPLOY.md)***.
+For deployment instructions, please refer to the [Deployment Guide](https://github.com/feagi/feagi/wiki/Deployment-(for-the-public)).
 
 &nbsp;
 # Framework Overview
@@ -33,13 +33,18 @@ to develop a fully functional artificial brain in the form of a neural network. 
 has the capability of using the seed genome as a starting point and evolving it through time, leading to a more capable 
 and more functional artificial brain over generations.
 
-![evolutionary process](_static/evolutionary_process.png)
-The process of evolving an artificial brain.
 
-We have decided to build integration with [MongoDb](https://www.mongodb.com) as the repository for maintaining 
+**The process of evolving an artificial brain**
+<img width="1695" alt="evolutionary_process" src="https://user-images.githubusercontent.com/52722031/176900880-eb4de756-ce51-4700-beb1-0bc4d539bfe6.png">
+
+
+
+FEAGI has integration with [MongoDb](https://www.mongodb.com) as the repository for maintaining 
 artificial genomes. We have also built an integration with [InfluxDb](https://www.influxdata.com/products/influxdb/) as a 
 repository for all the time-bound or sequential statistics that can be collected from the artificial brain. The design 
 is highly modular, and other databases can be utilized as needed.
 
-![ecosystem](_static/ecosystem.png)
-An overview of the FEAGI ecosystem.
+
+**An overview of the FEAGI ecosystem**
+![ecosystem](https://user-images.githubusercontent.com/52722031/176901442-915d55a6-3807-4aa7-b468-97d3e023aa0e.png)
+
