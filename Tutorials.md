@@ -17,22 +17,25 @@ This tutorial will detail everything needed to get feagi up and running. First w
 2. Select the default genomes option to choose from a list of preset genomes. You will then arrive on a page that looks like this. 
 ![image](https://user-images.githubusercontent.com/52722031/176266487-aa9df1eb-aea9-4c7a-a83a-668ad7dd4d9b.png)
 3. For this tutorial, we will select the default genome.
-4. Once we load a genome, two main panels will be displayed. On the left hand side is an interactive representation of the [artificial brain] (INSERT LINK). On the Right is the [simulation environment](insert link).
+4. Once we load a genome, two main panels will be displayed. On the left hand side is an interactive representation of the Artificial brain. On the Right is the simulation environment.
+
+**Pictures coming soon**
 
 ## Interacting with the artificial brain and the simulation environment
 
 1. The artificial brain simulation is interactive. To move around the simulation use the up, down, left, and right. To zoom in and out, use the Q,E, keys. To rotate use the A, W, S, D keys.
 2. To stimulate a voxel within a cortical area, click on a the voxel. This voxel should now appear green. Any green voxels will be stimulated when the space bar is pressed. To deselect all of the voxels, press the fn-del keys at the same time. 
+  * What is a voxel? Each cortical area consists of one or more voxels. Inside each voxel, there are one or more neurons. For the purposes of this tutorial, each voxel will only have one neuron. 
+  * What is inside a voxel? 
+  * How are voxels connected? 
 
-* What is a voxel? What is inside a voxel? How are voxels connected? Voxels can represent one or many neurons
 
-* Each cortical area consists of one or more voxels. 
-* Inside each voxel, there are one or more neurons. For the purposes of this demonstration, each voxel will only have one neuron. This indicatesWhen that neuron is active, it will send signals to 
+
  
 3. Here is some terminology that will be consistently used in the platform:
 * Each named group is considered a cortical area. A cortical area consists of one or more voxels.
 * voxels can be connected to each other in different ways. To learn more about the connectivity patterns [click here](INSERT LINK). 
-* A voxels can be three colors each with a different meaning
+* A voxels can be one of three colors each with a different meaning
   * Red: This means the voxel is active on a particular burst
   * Grey: This means a voxel is not active on a particular burst
   * Green: If the space bar is pressed, any of the green voxels will become activated
@@ -42,17 +45,3 @@ In our system there are Input Processing Units (IPUs) and Output Processing Unit
   * Motor OPU - converts cortical activation into commands that control the motors of the robot
 
 
-Using the GUI: When you first launch the GUI, there are multiple preset 
-Uploading a genome
-Describe IPU and OPU
-interacting with Godot and gazebo (potentially a video)
-Diagram Displaying the components and terminology (aka gazebo, Godot, etc.)
-stimulating particular cortical regions using space
-Tutorial 2: Learning to use the tools
-Upload associative learning genome
-enable grafana
-create stimulation protocol
-visualize LTP/ synaptic plasticity with Grafana
-Tutorial 3: Creating your own genome
-create your own genome (either using the GUI or using code)
-Explanation of the different genes for each cortical area
