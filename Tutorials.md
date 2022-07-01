@@ -24,6 +24,13 @@ This tutorial will detail everything needed to get feagi up and running. First w
 ## Interacting with the artificial brain and the simulation environment
 
 1. The artificial brain simulation is interactive. To move around the simulation use the up, down, left, and right. To zoom in and out, use the Q,E, keys. To rotate use the A, W, S, D keys.
+
+
+**The remainder of the tutorial is coming next week.**
+
+
+
+
 2. To stimulate a voxel within a cortical area, click on a the voxel. This voxel should now appear green. Any green voxels will be stimulated when the space bar is pressed. To deselect all of the voxels, press the fn-del keys at the same time. 
   * What is a voxel? Each cortical area consists of one or more voxels. Inside each voxel, there are one or more neurons. For the purposes of this tutorial, each voxel will only have one neuron. 
   * What is inside a voxel? 
