@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 
 - [Creating a Robot Simulation Using ROS2 and Gazebo](#creating-a-robot-simulation-using-ros2-and-gazebo)
   * [Introduction](#introduction)
