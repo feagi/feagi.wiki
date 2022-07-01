@@ -98,8 +98,14 @@ docker compose -f feagi.yml build
 `
 docker compose -f feagi.yml up -d
 `
+After running the docker compose command for the first time you should see logs that look like this:
+![Screen Shot 2022-07-01 at 1 51 34 PM](https://user-images.githubusercontent.com/52722031/176945978-f67faaee-79ff-4112-bbfc-7a2a524ab15c.png)
 
-To use the application, open browser at 127.0.0.1:3000
+The -d prevents the application logs from being displayed. If you would like to see the logs, don't include the -d parameter. 
+
+To launch the application, open browser to http://localhost:3000. You should see a page that looks like this: 
+![Screen Shot 2022-07-01 at 1 49 37 PM](https://user-images.githubusercontent.com/52722031/176946338-aabb9ab5-7bdb-4103-bb95-c580fde64b04.png)
+
 
 ## 5. re-Run
 After running and killing the FEAGI program, you need to remove all the containers by running the following command.
