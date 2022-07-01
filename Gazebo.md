@@ -1,17 +1,17 @@
-Embodiment is essential to testing the functionality of brain circuitry, whether artificial or not. FEAGI provides users the option of using a physical or simulated embodiment. This page will focus on the simulated embodiment. For information regarding physical embodiment, click [here](insert link).
+Embodiment is essential to testing the functionality of brain circuitry, whether artificial or not. FEAGI provides users the option of using a physical or simulated embodiment. This page will focus on the simulated embodiment. 
 
-# Introduction to Gazebo (Beginners Start Here)
+# Introduction to Gazebo 
 ## Simulation Environment Features
-FEAGI currently supports integration with Gazebo, which is a simulation tool ...
+FEAGI currently supports integration with [Gazebo](https://gazebosim.org/home), which is 3D robotics simulator.
 Features of Gazebo:
-* Integration with ROS
-* Real time ___
-* Supports user interaction with the environment and objects within the environment
+* Supports user interaction with the environment and objects within the environment.
+* User can add and manipulate objects within the simulated environment 
+* Integration with [ROS](https://www.ros.org) to help create custom robot applications
+
 
 ## How to interact with Gazebo
 For those who are unfamiliar navigating in gazebo, here are the most important controls. 
-* Scroll up: zoom in
-* Scroll down: zoom out
+* Scroll up: zoom in and zoom out
 * click and drag: move view left forward and backward
 * shift click and grad: rotate
 * Have the camera to follow the robot: Right click on the robot and select follow
