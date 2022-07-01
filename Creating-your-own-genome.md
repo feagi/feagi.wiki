@@ -1,32 +1,47 @@
 # What is a genome?
-* Genomes are FEAGI resources which define the connections of cortical areas for the FEAGI neural networks. The reason it is called a genome is due to the structure of the data. The structure allows for evolutionary algorithms to mutate and crossover individual genes, leading to more intelligent and capable neural networks.
-* Genomes define the ways in which synapses are created, but doesn't create the network. The network itself is created via synaptogenesis. For more information regarding the architecture please click [here](INSERT LINK). 
-* COMING SOON: parameters regarding robot embodiment will also be included in the genome to allow for brain and body to co-evolve. 
-* The genome is a data structure comprised of key-value pairs that provides user-configurable anatomical and physiological parameters to FEAGI for artificial brain development. The neuroembryogenesis module (`src/evo/neuroembryogenesis.py`) processes genome data and generates virtual anatomical features within the artificial brain, such as cortical areas, cortical layers, neurons and synapses. Users can generate an artificial brain capable of processing various input data types (via the Input Processing Unit - `src/ipu/source/`) and generating desirable behavior in a medium (ex: a robot) solely through modification of the seed genome. 
-* Does this page feel overwhelming? If so, please follow our [genome editing tutorial]() to get acquainted. 
+* The genome is a data structure comprised of key-value pairs that provides user-configurable anatomical and physiological parameters to FEAGI for artificial brain development. The neuroembryogenesis module (`src/evo/neuroembryogenesis.py`) processes genome data and generates virtual anatomical features within the artificial brain, such as cortical areas, cortical layers, neurons and synapses. Users can generate an artificial brain capable of processing various input data types (via the Input Processing Unit - `src/ipu/source/`) and generating desirable behavior in a medium (ex: a robot) solely through modification of the seed genome. COMING SOON: parameters regarding robot embodiment will also be included in the genome to allow for brain and body to co-evolve.
 
+**Does this page feel overwhelming?** If so, please follow our [genome editing tutorial]() to get acquainted. 
 
+# Understanding a Genome
+Our genomes are currently written in python, so in order to create or edit a genome, you will need to have a python IDE such as pycharm or VScode. The genome is essentially a dictionary. There are multiple sections of that dictionary that we will review here.
+1. [Blueprint](https://github.com/feagi/feagi/wiki/Creating-your-own-genome/blueprint) - this section defines the structure, connectivity, and properties of cortical areas
+2. neuron_morphologies - this section defines ways that synapses can be formed.
+3. species - this section defines information regarding the physical car
 
 # Blueprint
-The Genome declares a library of values/lists, one of the most imporant being the blueprint. The blueprint defines the characteristics of each cortical region, and the connections between the cortical regions. The [FEAGI ReadMe](https://github.com/Neuraville/feagi/blob/staging/src/evo/README.md) defines the structure of the genome. There are many nuances to the nomenclatures of the genes defined in the blueprint. Specifically in the Group id and Gene id. The following tables are an attempt to provide some context for these values. 
+The Genome declares a library of values/lists, one of the most imporant being the blueprint. The blueprint defines the characteristics of each cortical region and the connections between the cortical regions. There are many nuances to the nomenclatures of the genes defined in the blueprint. Specifically in the Group id and Gene id. The following sections are an attempt to provide some context for these values. 
+
+The existing genomes contain cortical areas nested under the `"blueprint"` key in `src/evo/static_genome.py` and are useful examples for creating new cortical areas. Other keys at the `"blueprint"` level are used for defining neurophysiologic and synaptogenic properties within a cortical area. Each cortical area belongs to a specific group (`"...-_group-..."`). Each gene in the blueprint section with the same group id will be applied to the same cortical area. 
+
+## Decoding a Gene
+
+![gene_id](https://user-images.githubusercontent.com/52722031/176909718-41b9776f-13f2-4941-8072-3dad1c708d3d.png)
 
 
-The existing genome contains cortical areas nested under the `"blueprint"` key in `src/evo/static_genome.py` and are useful examples for creating new cortical areas. Other keys at the `"blueprint"` level are used for further defining neurophysiologic and synaptogenic properties within a cortical area. Each cortical area belongs to a specific group (`"...-_group-..."`), possesses a user-defined cortical neuron count (`...-_n_cnt_...`), among other parameters, and is capable of being mapped to another region in the artificial brain.
+### Gene Parameters
 
-![gene_example](../../_static/gene_id.png)
 
+## Group ID
+
+## Group Classifier
+
+## Gene ID
+
+## Value type
 The figure above shows the structure of a single "gene" ID that is associated with a user-defined value and is part of a cortical area. The sections and sub-sections of the gene ID indicate the cortical area property it encodes. As an example, consider the following gene ID:
 
-    "_____10c-i__bat-nx-___bbx-i"
+    "_____10c-i__inf-nx-___bbx-i"
 
-Using the gene ID decoder above, we can determine that this is a non-evolvable, cortical-level battery IPU (`...-i__bat-...`) gene that is associated with an integer (`...-i`) value which represents the battery IPU cortical area block boundary x-dimension magnitude (`...-___bbx-...`). The following image shows the genes comprising the battery IPU cortical area and their corresponding values:  
+Using the gene ID decoder above, we can determine that this is a non-evolvable, cortical-level infrared IPU `(...-i__inf-...)` gene that is associated with an integer `(...-i)` value which represents the infrared IPU cortical area block boundary x-dimension magnitude `(...-___bbx-...)`. The following image shows the genes comprising the infrared IPU cortical area and their corresponding values:
 
-![cortical_area](../../_static/cortical_area.png)
+![IR IPU Sample Genome](https://user-images.githubusercontent.com/52722031/176915243-16c3a72f-e2f3-4178-954b-6e20dc2a3c20.png)
 
-Cortical areas in the genome have dimensions for accommodating the proliferation of neurons and formation of synapses within the defined area. Note the genes that encode geometric (`...-geo_...`) and block (`...-___bb...`) boundaries listed for the _x_, _y_ and _z_ dimensions. Geometric boundaries refer to the overall dimensions of the cortical area and consist of min/max values for each dimension (ex: x0 --> x1). Blocks (i.e. voxels) are cortical area subregions that facilitate the localization of neurons for activation following translation of brain input data. Each neuron cell body created via neurogenesis is associated with a point _(x, y, z)_ existing within these boundaries. Users must define boundaries according to the nature of the input data to ensure its appropriate translation to neuronal activity. Users can subdivide cortical areas by setting block boundaries, which define the dimensions of a block. To better illustrate the concept, if a user defined a `100x100x100` (_x_, _y_, _z_) cortical area with `10x10x10` block boundaries, the cortical area will be divided into `10` blocks, each containing unique neurons. FEAGI will then create references to these blocks, allowing for faster and more refined stimulation of neurons in the cortical area.
+### Special Group IDs
+Particular group IDs in the blueprint define cortical regions with preset functionalities. These cortical areas are Input Processing Units (IPUs), which translate information from an input device such as a microphone or camera into a format interpretable by the connectome or Output Processing Units (OPUs), which translate the neuronal activities as part of a specific region of the connectome to data packets interpretable by an output device such as a motor. The current predefined IPUs and OPUs are as follow
 
-### Group id
-| Value | Name | Description |  
+
+| Group ID | Cortical Region Name | Description |  
 | ----------- | ----------- | ----------- |
 | o__mot | Motor OPU | Motor OPU |
 | i__mot | Motor IPU | Motor IPU|
@@ -34,14 +49,6 @@ Cortical areas in the genome have dimensions for accommodating the proliferation
 | i__inf | Infrared Sensor IPU | Infrared Sensor IPU |
 | i__pro | Proximity IPU | Proximity IPU |
 | t__mot | Motor Thalamus | Motor Thalamus |
-
-### Group Classifier
-| Value | Group Classifier | Description |
-| ----------- | ----------- | ----------- |
-| cx | Cortical Parameters | Cortical Parameters |
-| nx | Neuron Parameters | Neuron Parameters |
-| xx | Tool Parameters | Tool Parameters |
-| sx | Statistics | Statistics |
 
 ### Gene id-Value Type
 From  `genome_processor.py` Line 257
