@@ -21,10 +21,6 @@ Here are some key highlights of the framework differentiating it from others:
 * Built-in tooling for powerful data visualization and functional insights 
 
 &nbsp;
-# Deployment
-For deployment instructions, please refer to the [Deployment Guide](https://github.com/feagi/feagi/wiki/Deployment-(for-the-public)).
-
-&nbsp;
 # Framework Overview
 There are a few key aspects to FEAGI: the evolutionary aspect, the maturity aspect, and the brain-inspired anatomical 
 aspects. The process begins with what we call a "*seed genome*." The seed genome is a densely coded data structure that 
@@ -48,3 +44,5 @@ is highly modular, and other databases can be utilized as needed.
 **An overview of the FEAGI ecosystem**
 ![ecosystem](https://user-images.githubusercontent.com/52722031/176901442-915d55a6-3807-4aa7-b468-97d3e023aa0e.png)
 
+# Want to get started? 
+Follow our [deployment guide](https://github.com/feagi/feagi/wiki/Deployment-(for-the-public)) to learn more.
