@@ -1,7 +1,5 @@
 # Platform Overview
 * [System Overview](https://github.com/feagi/feagi/wiki/System-Overview)
-* [Capabilities]()
-* [Use Cases]()
 * [Terminology](https://github.com/feagi/feagi/wiki/Terminology)
 # Using the Platform
 * [Deployment Guide](https://github.com/feagi/feagi/wiki/Deployment-(for-the-public))  
