@@ -70,6 +70,21 @@ feagi:
 
 </details>
 
+## Run Docker Desktop
+To launch docker desktop, open the application. You should see a window that looks like this
+![Screen Shot 2022-07-01 at 1 31 25 PM](https://user-images.githubusercontent.com/52722031/176945282-3fdfc4b7-f82c-4a2b-a8a1-0d6c86ac8acf.png)
+
+
+On Mac you can ensure that docker desktop is running by clicking on the docker icon in the top right corner of your screen. 
+
+![Screen Shot 2022-07-01 at 1 41 38 PM](https://user-images.githubusercontent.com/52722031/176945111-016fbeae-5935-4d72-9ec3-20bba7803ee5.png)
+
+If docker desktop is not running, you will encounter errors such as these:
+![Screen Shot 2022-07-01 at 1 26 26 PM](https://user-images.githubusercontent.com/52722031/176945380-64d94f1c-d28f-45b9-8ef3-e7978bc5ad1a.png)
+![Screen Shot 2022-07-01 at 1 29 23 PM](https://user-images.githubusercontent.com/52722031/176945407-1b7f3770-d0b2-4cf5-bb40-62aa02f907e7.png)
+
+
+
 ## 3. Build
 `
 cd [path to where feagi repo was cloned]/feagi/docker
