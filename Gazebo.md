@@ -29,6 +29,6 @@ All of the settings in gazebo regarding the type, weight, size, location, sensor
 * There are no walls in our environment so the robot can move forever
 
 # Advanced Gazebo Information: 
-In order to create custom simulations with ROS2 and Gazebo please refer to [this] page under the developer's guide for more information.
+In order to create custom simulations with ROS2 and Gazebo please refer to [this](https://github.com/feagi/feagi/wiki/Creating-a-Simulation-with-ROS2-and-Gazebo) page under the developer's guide for more information.
 
 
