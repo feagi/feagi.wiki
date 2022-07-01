@@ -106,6 +106,9 @@ The -d prevents the application logs from being displayed. If you would like to 
 To launch the application, open browser to http://localhost:3000. You should see a page that looks like this: 
 ![Screen Shot 2022-07-01 at 1 49 37 PM](https://user-images.githubusercontent.com/52722031/176946338-aabb9ab5-7bdb-4103-bb95-c580fde64b04.png)
 
+## Stopping the Application
+`docker compose -f feagi.yml down`
+![Screen Shot 2022-07-01 at 2 03 41 PM](https://user-images.githubusercontent.com/52722031/176947412-6ebc1f3a-eb3d-4acf-999c-b6b40c20df77.png)
 
 ## 5. re-Run
 After running and killing the FEAGI program, you need to remove all the containers by running the following command.
