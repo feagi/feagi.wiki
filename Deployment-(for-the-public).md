@@ -24,8 +24,8 @@ software using Docker. This document describes system requirements and the steps
 
 
 # Deployment
-## 1. Clone the repository to your local machine
-    git clone git@github.com:feagi/feagi.git
+## 1. Clone the repository to your machine
+    `git clone https://github.com/feagi/feagi.git`
 
 ## 2. Configure (Optional)
 <details>
@@ -69,7 +69,7 @@ feagi:
 
 </details>
 
-## Launch Docker Desktop
+## 3. Launch Docker Desktop
 To launch docker desktop, open the application. You should see a window that looks like this
 ![Screen Shot 2022-07-01 at 1 31 25 PM](https://user-images.githubusercontent.com/52722031/176945282-3fdfc4b7-f82c-4a2b-a8a1-0d6c86ac8acf.png)
 
@@ -79,7 +79,7 @@ On Mac you can ensure that docker desktop is running by clicking on the docker i
 ![Screen Shot 2022-07-01 at 1 41 38 PM](https://user-images.githubusercontent.com/52722031/176945111-016fbeae-5935-4d72-9ec3-20bba7803ee5.png)
 
 
-## 3. Build
+## 4. Build
 `
 cd [path to where feagi repo was cloned]/feagi/docker
 `
@@ -88,7 +88,7 @@ cd [path to where feagi repo was cloned]/feagi/docker
 docker compose -f feagi.yml build
 `
 
-## 4. Run
+## 5. Run
 `
 docker compose -f feagi.yml up -d
 `
@@ -100,13 +100,13 @@ The -d prevents the application logs from being displayed. If you would like to 
 To launch the application, open browser to http://localhost:3000. You should see a page that looks like this: 
 ![Screen Shot 2022-07-01 at 1 49 37 PM](https://user-images.githubusercontent.com/52722031/176946338-aabb9ab5-7bdb-4103-bb95-c580fde64b04.png)
 
-## Stopping the Application
+## 6. Stopping the Application
 Because the application is running in the background, there are two ways to stop the application. 
 1. Run the command `docker compose -f feagi.yml down` inside the feagi/docker folder on your local system.
 ![Screen Shot 2022-07-01 at 2 03 41 PM](https://user-images.githubusercontent.com/52722031/176947412-6ebc1f3a-eb3d-4acf-999c-b6b40c20df77.png)
+2. Stop the containers in the docker desktop application
 
-
-## Troubleshooting
+# Troubleshooting
 This section displays errors that users have encountered when trying to install feagi. If you encounter an error not listed here, please create an issue and we will do our best to help resolve it. Additionally, if you encounter any errors not listed here and you resolve them yourself, please add them here to help others.
 
 ### Errors encountered during cloning
