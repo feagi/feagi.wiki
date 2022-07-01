@@ -6,7 +6,6 @@ libraries as part of its ecosystem to provide visualization, data analytics, 3D 
 capabilities. We have containerized all the needed software packages and provided a simple method to deploy the entire
 software using Docker. This document describes system requirements and the steps to deploy FEAGI platform. 
 
-
 # Requirements
 ## Minimum System Requirements
 * Free storage:  5 GB
@@ -70,7 +69,7 @@ feagi:
 
 </details>
 
-## Run Docker Desktop
+## Launch Docker Desktop
 To launch docker desktop, open the application. You should see a window that looks like this
 ![Screen Shot 2022-07-01 at 1 31 25 PM](https://user-images.githubusercontent.com/52722031/176945282-3fdfc4b7-f82c-4a2b-a8a1-0d6c86ac8acf.png)
 
@@ -78,11 +77,6 @@ To launch docker desktop, open the application. You should see a window that loo
 On Mac you can ensure that docker desktop is running by clicking on the docker icon in the top right corner of your screen. 
 
 ![Screen Shot 2022-07-01 at 1 41 38 PM](https://user-images.githubusercontent.com/52722031/176945111-016fbeae-5935-4d72-9ec3-20bba7803ee5.png)
-
-If docker desktop is not running, you will encounter errors such as these:
-![Screen Shot 2022-07-01 at 1 26 26 PM](https://user-images.githubusercontent.com/52722031/176945380-64d94f1c-d28f-45b9-8ef3-e7978bc5ad1a.png)
-![Screen Shot 2022-07-01 at 1 29 23 PM](https://user-images.githubusercontent.com/52722031/176945407-1b7f3770-d0b2-4cf5-bb40-62aa02f907e7.png)
-
 
 
 ## 3. Build
@@ -107,12 +101,21 @@ To launch the application, open browser to http://localhost:3000. You should see
 ![Screen Shot 2022-07-01 at 1 49 37 PM](https://user-images.githubusercontent.com/52722031/176946338-aabb9ab5-7bdb-4103-bb95-c580fde64b04.png)
 
 ## Stopping the Application
-`docker compose -f feagi.yml down`
+Because the application is running in the background, there are two ways to stop the application. 
+1. Run the command `docker compose -f feagi.yml down` inside the feagi/docker folder on your local system.
 ![Screen Shot 2022-07-01 at 2 03 41 PM](https://user-images.githubusercontent.com/52722031/176947412-6ebc1f3a-eb3d-4acf-999c-b6b40c20df77.png)
 
-## 5. re-Run
-After running and killing the FEAGI program, you need to remove all the containers by running the following command.
-`
-docker compose -f feagi.yml down
-`
-You will then be able to re-run the program using the command from step 4.
+
+## Troubleshooting
+This section displays errors that users have encountered when trying to install feagi. If you encounter an error not listed here, please create an issue and we will do our best to help resolve it. Additionally, if you encounter any errors not listed here and you resolve them yourself, please add them here to help others.
+
+### Errors encountered during cloning
+
+### Errors encountered during building
+
+If you encounter any of the following errors, please ensure that docker desktop is running. These two errors were created when docker desktop was not yet installed or not launched. To launch docker desktop, follow the instructions listed under [Running Docker Desktop](#3.-Running-Docker-Desktop)
+1. ![Screen Shot 2022-07-01 at 1 26 26 PM](https://user-images.githubusercontent.com/52722031/176945380-64d94f1c-d28f-45b9-8ef3-e7978bc5ad1a.png)
+2. ![Screen Shot 2022-07-01 at 1 29 23 PM](https://user-images.githubusercontent.com/52722031/176945407-1b7f3770-d0b2-4cf5-bb40-62aa02f907e7.png)
+
+### Errors encountered during running
+
