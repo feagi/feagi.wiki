@@ -6,8 +6,8 @@ This tutorial will detail everything needed to get feagi up and running. First w
 1. If you haven't yet cloned and built the feagi repository, please follow the instructions listed here
 2. In the command line, navigate to the feagi folder on your local device.
 3. Change the directory to the docker folder by executing the command ```cd docker```
-4. Create an instance of the GUI by running the command
-``` docker compose -f feagi.yml -f feagi.private.yml down ```
+4. Create an instance of the application by running the command
+``` docker compose -f feagi.yml up -d ```
 5. Open a browser and navigate to http://localhost:3000/
 6. After a few seconds, the GUI will appear 
 ![image](https://user-images.githubusercontent.com/52722031/176264757-183931e2-7e31-4e6f-8611-ec4a4c4d4c2e.png)
