@@ -20,15 +20,16 @@ The red structure represents the origin in Godot. This structure shows the X, Y,
 # What am I looking at?
 ### Cortical Areas
 When you [load a genome](https://github.com/feagi/feagi/wiki/Tutorials#loading-a-genome), you will see clusters of voxels. Each cluster of voxels represents a cortical area. The label above each voxel represents the cortical area name (not to be confused with the cortical area ID). Parameters that define the structure and connectivity between cortical areas are defined in the [genome](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome).
-![godot_coordinates](https://user-images.githubusercontent.com/52722031/176727099-20db3bac-be3a-4843-aec5-b80375bde141.jpg)
+
+![Cortical Area and Voxel Label Godot](https://user-images.githubusercontent.com/52722031/177412067-0509f93f-1a52-4e6f-a9de-1daee6e87432.png)
 
 ### Voxels
-Each cortical area consists of one or more neurons. 
-
 In GODOT, a voxel can be one of three colors:
   * Red: The voxel is active
   * Grey: The voxel is not active
   * Green: If the space bar is pressed, the green voxels will become activated on the next burst
 
-A voxel becomes green when clicked. To stimulate the green voxels, press the space bar. To deselect all selected voxels, press the fn-delete keys at the same time. 
+![Color Voxel Labels Godot](https://user-images.githubusercontent.com/52722031/177412460-66507ad8-7541-4823-8b33-249c90a019a6.png)
+
+A voxel becomes green when clicked. To stimulate the green voxels, press the space bar. They will then turn red on the subsequent burst. To deselect all selected voxels, press the fn-delete keys at the same time. 
 
