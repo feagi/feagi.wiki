@@ -1,9 +1,9 @@
 These tutorials are intended to provide an introduction to some of the most important features in FEAGI. All tutorials assume you have already cloned the GitHub repository. If you haven't done that yet, please follow [these](https://github.com/feagi/feagi/wiki/Deployment-(for-the-public)) instructions.
 
 # Tutorial 1: Getting started with FEAGI
-This tutorial will detail everything needed to get feagi up and running. First we will review launching the gui, how to load a genome, and review some of the terminology used across the platform and throughout the documentation. VIDEO COMING SOON
+This tutorial will detail everything needed to get feagi up and running. First we will review launching the gui, how to load a genome onto a virtual robot, and review some of the terminology used across the platform and throughout the documentation. VIDEO COMING SOON
 ## Launching the GUI
-1. If you haven't yet cloned and built the feagi repository, please follow the instructions listed [here.](https://github.com/feagi/feagi/wiki/Deployment)
+1. If you haven't yet cloned and built the feagi repository, please follow the instructions listed in the [Deployment Guide](https://github.com/feagi/feagi/wiki/Deployment)
 2. In the command line, navigate to the feagi folder on your local device.
 3. Change the directory to the docker folder by executing the command ```cd docker```
 4. Create an instance of the application by running the command
@@ -11,7 +11,7 @@ This tutorial will detail everything needed to get feagi up and running. First w
 5. Open a browser and navigate to http://localhost:3000/
 6. After a few seconds, the GUI will appear 
 ![image](https://user-images.githubusercontent.com/52722031/176264757-183931e2-7e31-4e6f-8611-ec4a4c4d4c2e.png)
-## Selecting a genome
+## Loading a genome
 1. For this tutorial, select the virtual robot option. You will arrive on a page that looks like this
 ![image](https://user-images.githubusercontent.com/52722031/176265882-264a48ce-5299-49ce-99dd-2f046dcf3389.png)
 2. Select the default genomes option to choose from a list of preset genomes. You will then arrive on a page that looks like this. 
@@ -27,7 +27,14 @@ This tutorial will detail everything needed to get feagi up and running. First w
 
 
 **The remainder of the tutorial is coming next week.**
+* navigating godot and gazebo (link to the Godot and gazebo pages
+* Introduction to the components of the environment -- the two panels, the API docs, cortical areas, voxels, etc.
+* How to stimulate a voxel
+* What am I looking at? 
 
+The genome you just loaded is called the investigate genome. The purpose of this genome is to demonstrate a simple example of how our platform can integrate sensory information to influence motor actions. In this case, the smart car has three infrared sensors on the endplate. The IR IPU detects whether the car is on a bright surface or a dark surface. When a voxel in the IR IPU is illuminated, that sensor is detecting a dark surface. The inverse IR IPU is the exact opposite of the IR IPU. The voxels in the Inverse Infrared IPU become active when the sensor is detecting a bright surface. If any of the voxels in the IR IPU are active, the robot will move forward, because the IR IPU is connected to the forward cortical area. If all of the voxels in the inverse IR IU are active (meaning none of the voxels in the IR IPU are active) the car will rotate. The rotate and forward cortical areas synapse on the motor OPU to control the combination and extent of motor activation.
+
+The brain simulation component of FEAGI is an interactive representation of the brain. The most important interaction is via stimulation. When you click on a voxel and then press the space bar, you are activating that voxel. To demonstrate this capability, we will use the reset IPU. When the reset IPU is activated, it returns the robot to it initial starting location in the environment. First click on the reset IPU voxel. This voxel will now appear green. When you press the space bar, any voxels highlighted in green will be activated. It is possible to stimulate multiple voxels at a time. To deselect all active voxels, press fn-delete.
 
 
 
