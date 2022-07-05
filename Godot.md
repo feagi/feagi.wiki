@@ -15,6 +15,8 @@ To navigate Godot use the following keys:
 * **Zoom**: Q, E keys
 
 
+The red structure represents the origin in Godot. This structure shows the X, Y, Z axis. 
+
 # What am I looking at?
 ### Cortical Areas
 When you [load a genome](https://github.com/feagi/feagi/wiki/Tutorials#loading-a-genome), you will see clusters of voxels. Each cluster of voxels represents a cortical area. The label above each voxel represents the cortical area name (not to be confused with the cortical area ID). Parameters that define the structure and connectivity between cortical areas are defined in the [genome](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome).
