@@ -122,7 +122,8 @@ This section displays errors that users have encountered when trying to install 
 ### Errors encountered during building
 
 If you encounter any of the following errors, please ensure that docker desktop is running. These two errors were created when docker desktop was not yet installed or not launched. To launch docker desktop, follow the instructions listed under [Running Docker Desktop](#3.-Running-Docker-Desktop)
-1. ![Screen Shot 2022-07-01 at 1 26 26 PM](https://user-images.githubusercontent.com/52722031/176945380-64d94f1c-d28f-45b9-8ef3-e7978bc5ad1a.png)
+1. `Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get "http://%!F(MISSING)var%!F(MISSING)run%!F(MISSING)docker.sock/v1.24/version": dial unix /var/run/docker.sock: connect: permission denied: driver not connecting`
+
 2. ![Screen Shot 2022-07-01 at 1 29 23 PM](https://user-images.githubusercontent.com/52722031/176945407-1b7f3770-d0b2-4cf5-bb40-62aa02f907e7.png)
 
 ### Errors encountered during running
