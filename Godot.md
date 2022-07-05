@@ -27,6 +27,6 @@ In GODOT, a voxel can be one of three colors:
   * Red: The voxel is active
   * Grey: The voxel is not active
   * Green: If the space bar is pressed, the green voxels will become activated on the next burst
-A voxel becomes green when clicked. To stimulate the green voxels, press the space bar.
-To deselect all selected voxels, press the fn-delete keys at the same time. 
+
+A voxel becomes green when clicked. To stimulate the green voxels, press the space bar. To deselect all selected voxels, press the fn-delete keys at the same time. 
 
