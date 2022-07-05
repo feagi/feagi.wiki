@@ -9,8 +9,8 @@
 
 # Introduction
 FEAGI platform is consisted of core component known as FEAGI-core that is at large a Python package and responsible for 
-the creation, development, and operation of the artificial brain processes. Furthermore, FEAGI leverages many open-source 
-libraries as part of its ecosystem to provide visualization, data analytics, 3D simulation, and robot integration 
+the creation, development, and operation of the artificial brain processes. FEAGI leverages many open-source 
+libraries as part of its ecosystem to provide data visualization, data analytics, 3D simulation, and robot integration 
 capabilities. We have containerized all the needed software packages and provided a simple method to deploy the entire
 software using Docker. This document describes system requirements and the steps to deploy FEAGI platform. 
 
@@ -26,8 +26,8 @@ software using Docker. This document describes system requirements and the steps
 * **Linux**: Ubuntu (18.04)
 
 ## Dependencies
-* **Docker**: Desktop 4.7.1+, Engine 20.10.14+, Compose v2.4.1+
-* **Python**: 3.7+
+* **[Docker](https://docs.docker.com/get-docker/)**: Desktop 4.7.1+, Engine 20.10.14+, Compose v2.4.1+
+* **[Python](https://www.python.org/downloads/)**: 3.7+
 * **Git**:    Latest
 
 
