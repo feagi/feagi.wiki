@@ -2,7 +2,7 @@
 * [System Overview](https://github.com/feagi/feagi/wiki/System-Overview)
 * [Terminology](https://github.com/feagi/feagi/wiki/Terminology)
 # Using the Platform
-* [Deployment Guide](https://github.com/feagi/feagi/wiki/Deployment-(for-the-public))  
+* [Deployment Guide](https://github.com/feagi/feagi/wiki/Deployment)  
 * [Introductory Tutorials](https://github.com/feagi/feagi/wiki/Tutorials)  
 * [Using the APIs](https://github.com/feagi/feagi/wiki/APIs)  
 * [Brain Visualization and Embodiment Tools](https://github.com/feagi/feagi/wiki/Tools)
