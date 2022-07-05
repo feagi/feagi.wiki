@@ -25,9 +25,9 @@ When you [load a genome](https://github.com/feagi/feagi/wiki/Tutorials#loading-a
 
 ### Voxels
 In GODOT, a voxel can be one of three colors:
-  * Red: The voxel is active
-  * Grey: The voxel is not active
-  * Green: If the space bar is pressed, the green voxels will become activated on the next burst
+  * **Red**: The voxel is active
+  * **Grey**: The voxel is not active
+  * **Green**: If the space bar is pressed, the green voxels will become activated on the next burst
 
 ![Color Voxel Labels Godot](https://user-images.githubusercontent.com/52722031/177412460-66507ad8-7541-4823-8b33-249c90a019a6.png)
 
