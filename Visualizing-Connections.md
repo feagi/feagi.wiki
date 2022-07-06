@@ -17,7 +17,7 @@ This tool helps visualize a higher level of connectivity between cortical areas.
 ![Connectome Mapping Visualization](https://user-images.githubusercontent.com/52722031/177621879-067829fa-d365-42fc-9bf3-824c34a93a7c.png)
 
 ## How to Use the Tool
-1. In order to use the Cortical Connectome Mapping tool, you need to run FEAGI with an additional command then the one listed in the introductory tutorials and deployment guide. This will allow the FEAGI logs to be printed to the terminal or command prompt. Run the following commands in the terminal.
+1. In order to use the Cortical Connectome Mapping tool, you need to run FEAGI with an additional command then the one listed in the introductory tutorials and deployment guide. This will allow the FEAGI logs to be printed to the terminal or command prompt. Run the following commands in the terminal.   
   a. `docker compose -f feagi.yml up -d`  
   b. `docker compose -f feagi.yml logs feagi --follow`  
 2. After launching FEAGI and loading a genome, navigate to the API DOCs (For additional information on how to do this, please click [here](https://github.com/feagi/feagi/wiki/APIs#accessing-the-apis))
