@@ -1,8 +1,8 @@
 # Overview
-* What is a genome?
+* [What is a Genome?](#What-is-a-Genome?)
   * System Requirements
-* Blueprint
-  * Gene Decoding
+* [Blueprint](#Blueprint)
+  * [Gene Decoding](#Gene-Decoding)
     * Expression Parameters
     * Cortical ID
       * [Special Cortical IDs](#Special-Cortical-IDs)
@@ -14,7 +14,7 @@
 * Species
 
 
-# What is a genome?
+# What is a Genome?
 The genome is a data structure comprised of key-value pairs that provides user-configurable anatomical and physiological parameters to FEAGI for artificial brain development. The neuroembryogenesis module (`src/evo/neuroembryogenesis.py`) processes genome data and generates virtual anatomical features within the artificial brain, such as cortical areas, cortical layers, neurons and synapses. Users can generate an artificial brain capable of processing various input data types (via the Input Processing Unit - `src/ipu/source/`) and generating desirable behavior in a medium (ex: a robot) solely through modification of the seed genome. 
 
 **Does this page feel overwhelming?** If so, please follow our [genome editing tutorial]() to get acquainted. 
