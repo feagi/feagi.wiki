@@ -2,7 +2,6 @@
 * [What is a Genome?](#What-is-a-Genome?)
   * System Requirements
 * [Blueprint](#Blueprint)
-  * [Gene Decoding](#Gene-Decoding)
     * Expression Parameters
     * Cortical ID
       * [Special Cortical IDs](#Special-Cortical-IDs)
@@ -10,7 +9,7 @@
     * Encoding ID
     * Value Type
   * Examples
-* Neuron Morphologies
+* Neuron Morphologies](#Neuron-Morphologies]
 * Species
 
 
