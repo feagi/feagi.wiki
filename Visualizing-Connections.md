@@ -41,8 +41,5 @@ i__bat t_mred
 
 5. Open a new browser tab and navigate to https://csacademy.com/app/graph_editor/
 6. Paste the data from the logs under graph data in the left sidebar.
-
-![Graph_editor T](https://user-images.githubusercontent.com/52722031/177625687-5b010dca-8c9c-4ce4-aa78-00eb6b687028.png)
-
 7. Click custom labels at the top to ensure you are visualizing the IDs of the cortical areas. 
 
