@@ -5,8 +5,8 @@
 
 # Accessing the APIs
 The FEAGI APIs can be accessed in two ways:
-1. From the GUI(#Accessing-APIs-from-the-GUI)
-2. From a Browser(#Accessing-APIs-from-a-Browser)
+1. [From the GUI](#Accessing-APIs-from-the-GUI)
+2. [From a Browser](#Accessing-APIs-from-a-Browser)
 
 ## Accessing APIs from the GUI
 1. Launch FEAGI by running the `docker compose -f feagi.yml up -d`
