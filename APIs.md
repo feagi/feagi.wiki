@@ -5,8 +5,8 @@
 
 # Accessing the APIs
 The FEAGI APIs can be accessed in two ways:
-1. From the Gui
-2. From a Browser
+1. From the GUI(#Accessing-APIs-from-the-GUI)
+2. From a Browser(#Accessing-APIs-from-a-Browser)
 
 ## Accessing APIs from the GUI
 1. Launch FEAGI by running the `docker compose -f feagi.yml up -d`
@@ -15,7 +15,7 @@ The FEAGI APIs can be accessed in two ways:
 3. When you click on the API DOCS, a second tab will load with all of the APIs and the corresponding documentation.
 ![Screen Shot 2022-07-06 at 11 32 20 AM](https://user-images.githubusercontent.com/52722031/177588664-23993303-8d37-4cdb-b94a-fe010db4dc17.png)
 
-## Accessing APIs from a browser
+## Accessing APIs from a Browser
 1.  Launch FEAGI by running the `docker compose -f feagi.yml up -d`
 2. Once you launch FEAGI, open a browser and navigate to http://localhost:8000/docs. NOTE: If you changed your port mappings during deployment, you will need to use the port you specified in the feagi section of the feagi.yml file. 
 
@@ -28,14 +28,14 @@ The FEAGI APIs can be accessed in two ways:
 
 
 # Notes
-The APIs for FEAGI can be used at any point after launching the GUI. Most of the APIs will not be functional until you load a genome, either using the GUI or the API. This page will detail how to access the APIs from the GUI, the most important API features, as well as where to find the complete documentation on the function and usage of each API. 
-
-Due to complex syntax for some of the APIs, we recommend using a postman collection. Postman is a tool that allows you to save APIs. We have a saved version of our postman collection that once you create an account, you can import and modify. Here is a tutorial on how to import a postman collection. 
+* The APIs for FEAGI can be used at any point after launching the GUI, although most of the APIs such as download genome, will not be functional until you load a genome. 
+* Due to complex syntax for some of the APIs, we recommend creating a [postman collection](https://www.postman.com). Postman is a tool that simplifies using and creating APIs. As more tutorials are created, we will have postman collections that correspond with each tutorial where relevant.
 
 # Tutorials on specific APIs
 * Brain Activity Monitoring 
   * Membrane Potential
   * Post-synaptic potential
 * Introductory Tutorial
-  * How to upload a genome
+  * How to upload and download a genome
 * Simulation Protocols
+* Shock Protocols
