@@ -17,7 +17,7 @@
 ## Creating Your Own Genomes
 
 * [Interpreting a Genome](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome)  
-* [Editing a genome]()  
+* [Editing a genome](https://github.com/feagi/feagi/wiki/Editing-a-Genome)  
 * [Defining Synapses](https://github.com/feagi/feagi/wiki/Synaptic-Connectivity-Rules)  
 
 ## Developer's Guide
