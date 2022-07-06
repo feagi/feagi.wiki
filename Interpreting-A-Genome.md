@@ -17,8 +17,9 @@
 The genome is a data structure comprised of key-value pairs that provides user-configurable anatomical and physiological parameters to FEAGI for artificial brain development. The neuroembryogenesis module (`src/evo/neuroembryogenesis.py`) processes genome data and generates virtual anatomical features within the artificial brain, such as cortical areas, cortical layers, neurons and synapses. Users can generate an artificial brain capable of processing various input data types (via the Input Processing Unit - `src/ipu/source/`) and generating desirable behavior in a medium (ex: a robot) solely through modification of the seed genome. 
 
 **Does this page feel overwhelming?** If so, please follow our [genome editing tutorial]() to get acquainted. 
+**
 
-Our genomes are currently written in python, so in order to create or edit a genome, you will need to have a python IDE such as pycharm or VS Code. The genome is essentially a dictionary. There are multiple sections of that dictionary. 
+Our genomes are currently written in python, so in order to create or edit a genome, you will need to have a python IDE such as pycharm or VS Code. If you are already familiar with the structure of the genome and want to edit the genome, follow [these instructions](https://github.com/feagi/feagi/wiki/Editing-a-Genome). The genome is essentially a dictionary. There are multiple sections of that dictionary. 
 1. [Blueprint](#Blueprint) - this section defines the structure, connectivity, and properties of cortical areas
 2. Neuron Morphologies - this section defines ways that synapses can be formed.
 3. Species - this section defines information regarding the physical car
