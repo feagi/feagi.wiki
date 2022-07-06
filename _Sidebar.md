@@ -9,7 +9,7 @@
   * [godot](https://github.com/feagi/feagi/wiki/Godot)   
   * [grafana](https://github.com/feagi/feagi/wiki/Grafana)  
   * [gazebo](https://github.com/feagi/feagi/wiki/Gazebo)  
-  * [Visualizing Synapses](https://github.com/feagi/feagi/wiki/Visualizing-Synapses)  
+  * [Visualizing Connections](https://github.com/feagi/feagi/wiki/Visualizing-Connections)  
   * [stimulation]()  
   * [shock]()  
 
