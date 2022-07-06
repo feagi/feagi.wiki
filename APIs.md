@@ -36,7 +36,8 @@ Once you load the API DOCs you will land on the following page.
 
 5. Ensure the API call was successful. If you used a GET API you will see the information you are intending to retrieve in the response body.
 
-# Tutorials on specific APIs
+# Usage for specific APIs
+* [Cortical Connectome Visualization](https://github.com/feagi/feagi/wiki/Visualizing-Connections)
 * Brain Activity Monitoring 
   * Membrane Potential
   * Post-synaptic potential
