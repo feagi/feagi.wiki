@@ -27,25 +27,15 @@ The FEAGI APIs can be accessed in two ways:
 5. Ensure the API call was successful. If you used a GET API you will see the information you are intending to retrieve in the response body.
 
 
-
-
+# Notes
 The APIs for FEAGI can be used at any point after launching the GUI. Most of the APIs will not be functional until you load a genome, either using the GUI or the API. This page will detail how to access the APIs from the GUI, the most important API features, as well as where to find the complete documentation on the function and usage of each API. 
 
-# Notable API features
-1. You don't need to restart feagi every time you want to test a new genome. Use the __ genome API. 
+Due to complex syntax for some of the APIs, we recommend using a postman collection. Postman is a tool that allows you to save APIs. We have a saved version of our postman collection that once you create an account, you can import and modify. Here is a tutorial on how to import a postman collection. 
 
-# Individual API overview
-### Genome
-#### Reupload genome
-This API allows you to reload or upload a new genome without having to restart the GUI. 
-
-### Stimulation
-### Insights
-### Training
-### Robot
-### Connectome
-### Burst Engine
-### Networking
-### Peripheral Nervous System
-### System
-### GUI
+# Tutorials on specific APIs
+* Brain Activity Monitoring 
+  * Membrane Potential
+  * Post-synaptic potential
+* Introductory Tutorial
+  * How to upload a genome
+* Simulation Protocols
