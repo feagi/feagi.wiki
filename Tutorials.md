@@ -23,8 +23,7 @@ This tutorial will detail everything needed to get feagi up and running. First w
 
 ## Interacting with the artificial brain and the simulation environment
 
-1. The artificial brain simulation is interactive. To move around the simulation use the up, down, left, and right. To zoom in and out, use the Q,E, keys. To rotate use the A, W, S, D keys.
-
+The following environment 
 
 **The remainder of the tutorial is coming next week.**
 * navigating godot and gazebo (link to the Godot and gazebo pages
