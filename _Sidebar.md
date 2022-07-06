@@ -10,8 +10,6 @@
   * [grafana](https://github.com/feagi/feagi/wiki/Grafana)  
   * [gazebo](https://github.com/feagi/feagi/wiki/Gazebo)  
   * [Visualizing Connections](https://github.com/feagi/feagi/wiki/Visualizing-Connections)  
-  * [stimulation]()  
-  * [shock]()  
 
 
 ## Creating Your Own Genomes
