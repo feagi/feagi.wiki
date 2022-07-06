@@ -14,22 +14,19 @@
 
 
 # What is a Genome?
-The genome is a data structure comprised of key-value pairs that provides user-configurable anatomical and physiological parameters to FEAGI for artificial brain development. The neuroembryogenesis module (`src/evo/neuroembryogenesis.py`) processes genome data and generates virtual anatomical features within the artificial brain, such as cortical areas, cortical layers, neurons and synapses. Users can generate an artificial brain capable of processing various input data types (via the Input Processing Unit - `src/ipu/source/`) and generating desirable behavior in a medium (ex: a robot) solely through modification of the seed genome. 
-
-**Does this page feel overwhelming?** If so, please follow our [genome editing tutorial]() to get acquainted. 
-**
+The genome is a data structure comprised of key-value pairs that provides user-configurable anatomical and physiological parameters to FEAGI for artificial brain development. The [neuroembryogenesis module](https://github.com/feagi/feagi/blob/staging/src/evo/neuroembryogenesis.py) processes genome data and generates virtual anatomical features within the artificial brain, such as cortical areas, cortical layers, neurons and synapses. Users can generate an artificial brain capable of processing various input data types and generating desirable behavior in a medium (ex: a robot) solely through modification of the seed genome. 
 
 Our genomes are currently written in python, so in order to create or edit a genome, you will need to have a python IDE such as pycharm or VS Code. If you are already familiar with the structure of the genome and want to edit the genome, follow [these instructions](https://github.com/feagi/feagi/wiki/Editing-a-Genome). The genome is essentially a dictionary. There are multiple sections of that dictionary. 
 1. [Blueprint](#Blueprint) - this section defines the structure, connectivity, and properties of cortical areas
-2. Neuron Morphologies - this section defines ways that synapses can be formed.
+2. [Neuron Morphologies](#Neuron-Morphologies) - this section defines ways that synapses can be formed
 3. Species - this section defines information regarding the physical car
 
 # Blueprint
 The Genome declares a library of values/lists, one of the most imporant being the blueprint. The blueprint defines the characteristics of each cortical region and the connections between the cortical regions. There are many nuances to the nomenclatures of the genes defined in the blueprint. Specifically in the Group id and Gene id. The following sections are an attempt to provide some context for these values. 
 
-The existing genomes contain cortical areas nested under the `"blueprint"` key in `src/evo/static_genome.py` and are useful examples for creating new cortical areas. Other keys at the `"blueprint"` level are used for defining neurophysiologic and synaptogenic properties within a cortical area. Each cortical area belongs to a specific group (`"...-_group-..."`). Each gene in the blueprint section with the same group id will be applied to the same cortical area. 
+The existing genomes contain cortical areas nested under the `"blueprint"` key in `src/evo/static_genome.py` and are useful examples for creating new cortical areas. Other keys at the `"blueprint"` level are used for defining neurophysiologic and synaptogenic properties within a cortical area.
 
-There five components of the gene:
+**There five components of the gene:**
 1. Expression Parameters
 2. Cortical ID
 3. Gene Classifier
@@ -41,6 +38,7 @@ There five components of the gene:
 ## Expression Parameters
 
 ## Cortical ID
+Each cortical area belongs to a specific group (`"...-_group-..."`). Each gene in the blueprint section with the same group id will be applied to the same cortical area.
 
 ### Special Cortical IDs
 Particular group IDs in the blueprint define cortical regions with preset functionalities. These cortical areas are Input Processing Units (IPUs), which translate information from an input device such as a microphone or camera into a format interpretable by the connectome or Output Processing Units (OPUs), which translate the neuronal activities as part of a specific region of the connectome to data packets interpretable by an output device such as a motor. The current predefined IPUs and OPUs are listed below
