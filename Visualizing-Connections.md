@@ -1,8 +1,8 @@
 # Introduction
-The primary representation of FEAGI's artificial brain is via GODOT. To prevent GODOT from being overwhelming, we didn't provide the capability of visualizing connectivity between cortical areas, voxels, or neurons. The two tools we currently have to visualize the connectivity are syn_vis and cortical mapping visualizer. 
+The primary representation of FEAGI's artificial brain is via GODOT. To prevent GODOT from being overwhelming, we didn't provide the capability of visualizing connectivity between cortical areas, voxels, or neurons. The two tools we currently have to visualize the connectivity are syn_vis and cortical connectome mapping. 
 
 
-# Syn_viz
+# Syn_vis
 To visualize synapses between individual voxels, we created a tool called syn_vis that uses matplotlib to help visualize all the synaptic connections between two cortical areas in 3D. Syn_vis works by finding the specified cortical area ids within a saved connectome and allows a user to visualize the connections between the two regions. Additionally, it allows you to visualize the connections within a cortical area if you use cortical area id for the destination and source cortical area.
 
 **Demonstrating the synaptic connections between two cortical areas**
