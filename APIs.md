@@ -26,11 +26,6 @@ The FEAGI APIs can be accessed in two ways:
 4. Click execute
 5. Ensure the API call was successful. If you used a GET API you will see the information you are intending to retrieve in the response body.
 
-
-# Notes
-* The APIs for FEAGI can be used at any point after launching the GUI, although most of the APIs such as download genome, will not be functional until you load a genome. 
-* Due to complex syntax for some of the APIs, we recommend creating a [postman collection](https://www.postman.com). Postman is a tool that simplifies using and creating APIs. As more tutorials are created, we will have postman collections that correspond with each tutorial where relevant.
-
 # Tutorials on specific APIs
 * Brain Activity Monitoring 
   * Membrane Potential
@@ -39,3 +34,7 @@ The FEAGI APIs can be accessed in two ways:
   * How to upload and download a genome
 * Simulation Protocols
 * Shock Protocols
+
+# Notes
+* The APIs for FEAGI can be used at any point after launching the GUI, although most of the APIs such as download genome, will not be functional until you load a genome. 
+* Due to complex syntax for some of the APIs, we recommend creating a [postman collection](https://www.postman.com). Postman is a tool that simplifies using and creating APIs. As more tutorials are created, we will have postman collections that correspond with each tutorial where relevant.
