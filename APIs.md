@@ -1,9 +1,9 @@
 # Overview
-* Accessing the APIs
-* Notable Features
+* [Accessing the APIs](#Accessing-the-APIs)
+* [Using the APIs](#Using-the-APIs)
 * API documentation
 
-# How to Access the APIs
+# Accessing the APIs
 The FEAGI APIs can be accessed in two ways:
 1. From the Gui
 2. From a Browser
