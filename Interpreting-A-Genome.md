@@ -2,7 +2,7 @@
 * [What is a Genome?](#What-is-a-Genome?)
   * System Requirements
 * [Blueprint](#Blueprint)
-    * Expression Parameters
+    * [Expression Parameters](#Expression-Parameters)
     * Cortical ID
       * [Special Cortical IDs](#Special-Cortical-IDs)
     * Gene Classifier
