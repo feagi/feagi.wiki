@@ -27,15 +27,35 @@ The Genome declares a library of values/lists, one of the most imporant being th
 The existing genomes contain cortical areas nested under the `"blueprint"` key in `src/evo/static_genome.py` and are useful examples for creating new cortical areas. Other keys at the `"blueprint"` level are used for defining neurophysiologic and synaptogenic properties within a cortical area.
 
 **There five components of the gene:**
-1. Expression Parameters
+1. [Expression Parameters](#Expression-Parameters)
 2. Cortical ID
 3. Gene Classifier
 4. Encoding ID
 5. Value Type
 
-**INSERT DECODING A GENOME DIAGRAM WITH UPDATED LABELS**
+![Genome Interpretation Screenshot](https://user-images.githubusercontent.com/52722031/177816754-68cee85d-3258-4533-b9e5-c1465e386c03.png)
 
 ## Expression Parameters
+The first 8 symbols of a gene are called the expression parameters. The position of the characters matters, as a value in each position represents different things.
+
+#### Reserved Characters `XXXXX___` 
+The first five characters are reserved, meaning a character in those positions will not have an impact on the function of the genome. They are purposely left blank for future parameters that may be incorporated into the genome. 
+#### Gene Expression Switch `_____X__`
+The sixth character within the expression parameters represents the gene expression switch. The value of this character must be either 1 or 0. Take care when disabling genes. Some genes are required for the creation of cortical areas and errors may arise if particular genes are not expressed.
+#### Evolvability Switch `______X_`
+The seventh character represents the gene evolvability switch. The value of this character must be either 1 or 0. This determines what genes can be mutated or crossed over during evolution and which genes need to remain the same. If we are creating a genome for an embodiment of a physical robot that has four motors, we might not want to evolve the genes directly relating to the size of the motor activation cortical region because the brain would no longer be properly coupled to the body.
+| Value      | Meaning |
+| ----------- | ----------- |
+| 0      | The gene will not be evolved       |
+| 1   | The gene will be evolved        |
+
+#### Gene Type `_______X`
+The gene type represent what specific aspects of the brain the gene relates to. Currently all of the genes in the blueprint section use the value `c`.
+| Value      | Meaning |
+| ----------- | ----------- |
+| c      | cortical      |
+| r   | growth rule     |
+| b | brain level |
 
 ## Cortical ID
 Each cortical area belongs to a specific group (`"...-_group-..."`). Each gene in the blueprint section with the same group id will be applied to the same cortical area.
