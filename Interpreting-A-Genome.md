@@ -3,7 +3,7 @@
   * System Requirements
 * [Blueprint](#Blueprint)
     * [Expression Parameters](#Expression-Parameters)
-    * Cortical ID
+    * [Cortical ID](#Cortical-ID)
       * [Special Cortical IDs](#Special-Cortical-IDs)
     * Gene Classifier
     * Encoding ID
@@ -28,7 +28,7 @@ The existing genomes contain cortical areas nested under the `"blueprint"` key i
 
 **There five components of the gene:**
 1. [Expression Parameters](#Expression-Parameters)
-2. Cortical ID
+2. [Cortical ID](#Cortical-ID)
 3. Gene Classifier
 4. Encoding ID
 5. Value Type
@@ -58,13 +58,13 @@ The gene type represent what specific aspects of the brain the gene relates to. 
 | b | brain level |
 
 ## Cortical ID
-Each cortical area belongs to a specific group (`"...-_group-..."`). Each gene in the blueprint section with the same group id will be applied to the same cortical area.
+The next six characters in the genome represent the Cortical ID. In the blueprint section, all genes are regulating properties of a specific cortical area. Each gene in the blueprint section with the same Cortical ID will be applied to the same cortical area. The cortical area ID is six characters and can include any combination of numbers and letters. 
 
 ### Special Cortical IDs
-Particular group IDs in the blueprint define cortical regions with preset functionalities. These cortical areas are Input Processing Units (IPUs), which translate information from an input device such as a microphone or camera into a format interpretable by the connectome or Output Processing Units (OPUs), which translate the neuronal activities as part of a specific region of the connectome to data packets interpretable by an output device such as a motor. The current predefined IPUs and OPUs are listed below
+Particular Cortical IDs in the blueprint define cortical regions with preset functionalities. These cortical areas are Input Processing Units (IPUs), which translate information from an input device such as a microphone or camera into a format interpretable by the connectome or Output Processing Units (OPUs), which translate the neuronal activities as part of a specific region of the connectome to data packets interpretable by an output device such as a motor.. All the current IPUs and OPUs are listed below
 
 
-| Group ID | Cortical Region Name | Description |  
+| Cortical ID | Cortical Region Name | Description |  
 | ----------- | ----------- | ----------- |
 | o__mot | Motor OPU | Converts activation of particular voxels into activation of the motors in the simulated or physical robot  |
 | i__mot | Motor IPU | Gets activated in response to movement of the motors (proprioceptive input) |
@@ -72,10 +72,17 @@ Particular group IDs in the blueprint define cortical regions with preset functi
 | i__inf | Infrared Sensor IPU | Converts data from infrared sensors into neuronal activation  |
 | i__pro | Proximity IPU | Converts data from ultrasonic sensors into neuronal activation|
 
-TODO: Add information regarding cortical area design
+**TODO: Add information regarding specific usage of IPUs and OPUs, add missing special cortical areas, and information on how to interpret the data in Godot for those areas, etc.**
 
 ## Gene Classifier
+The gene classifier represents what type of parameters the encoding ID is representing. This is related to the genome processor in the evolutionary folder. 
 
+| Value | Group Classifier | Description |
+| ----------- | ----------- | ----------- |
+| cx | Cortical Parameters | Cortical Parameters |
+| nx | Neuron Parameters | Neuron Parameters |
+| xx | Tool Parameters | Tool Parameters |
+| sx | Statistics | Statistics |
 
 ## Encoding ID
 From  `genome_processor.py` Line 257
