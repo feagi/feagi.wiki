@@ -57,4 +57,9 @@ In our system there are Input Processing Units (IPUs) and Output Processing Unit
   * Infrared IPU - converts data from infrared sensors on the physical robot into a cortical structure
   * Motor OPU - converts cortical activation into commands that control the motors of the robot
 
-
+# Learned Line Tracking
+1. Upload the conditioned_avoidance_2.py genome in the smart car repository using the GUI
+2. Wait for gazebo and Godot to load
+3. Use the Postman collection and execute the 1. enable shock in dark API and 2. increase burst duration
+4. Wait until the robot has driven through dark and bright spaces to ensure synaptic plasticity has occurred (this will vary depending on the map. You might need to move the robot to an area where it will cross bright and dark spaces)
+5. Use the postman collection to execute APIs 3 and 4 to disable the shock and to reduce the motor power
