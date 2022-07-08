@@ -16,7 +16,7 @@ The FEAGI APIs can be accessed in two ways:
 
 ## Accessing APIs from a Browser
 1.  Launch FEAGI by running the `docker compose -f feagi.yml up -d`
-2. Once you launch FEAGI, open a browser and navigate to http://localhost:8000/docs.
+2. Once you launch FEAGI, open a browser and navigate to http://localhost:8000/docs.  
 **NOTE**: If you changed your port mappings during deployment, you will need to use the port you specified in the feagi section of the feagi.yml file. 
 
 # How to Use the APIs
