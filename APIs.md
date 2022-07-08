@@ -38,7 +38,7 @@ Once you load the API DOCs you will land on the following page.
 
 # Usage for specific APIs
 * [Cortical Connectome Visualization](https://github.com/feagi/feagi/wiki/Visualizing-Connections)
-* Brain Activity Monitoring 
+* [Brain Activity Monitoring](https://github.com/feagi/feagi/wiki/Grafana)
   * Membrane Potential
   * Post-synaptic potential
 * Introductory Tutorial
