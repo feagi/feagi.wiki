@@ -58,7 +58,7 @@ The post-synaptic potential of a neuron is set in the genome. When a neuron beco
 If no data appears in the dashboard despite a successful API call, it may be necessary to change the dashboard's Time Range (upper right corner of dashboard), which controls how far into the past the panel's time scale extends, to one of the values present in the dropdown menu (ex: Last _n_ minutes).
   &nbsp;  
   ![time_range](./_static/grafana_menu.png)  
-# How to customize the dashboard
+# Customizing the Dashboard
 To learn more about Grafana dashboards (creation, customization, management, etc.), visit the following resources:
 * [Grafana Dashboard overview](https://grafana.com/docs/grafana/latest/dashboards/?pg=docs)
 * [Best practices for creating dashboards](https://grafana.com/docs/grafana/latest/best-practices/best-practices-for-creating-dashboards/)
