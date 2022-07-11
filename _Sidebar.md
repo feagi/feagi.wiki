@@ -14,7 +14,8 @@
 
 ## Creating Your Own Genomes
 
-* [Interpreting a Genome](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome)  
+* [Interpreting a Genome](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome)
+* [Special Cortical Areas](https://github.com/feagi/feagi/wiki/Special-Cortical-Areas)  
 * [Editing a genome](https://github.com/feagi/feagi/wiki/Editing-a-Genome)  
 * [Defining Synapses](https://github.com/feagi/feagi/wiki/Synaptic-Connectivity-Rules)  
 
