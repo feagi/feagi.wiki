@@ -27,17 +27,19 @@ This tutorial will detail everything needed to get feagi up and running. First w
 ![Screen Shot 2022-07-11 at 4 09 31 PM](https://user-images.githubusercontent.com/52722031/178349613-9b91ed37-bd64-40fe-b6f9-c4d45dc01195.png)
 
 ## Interacting with the artificial brain and the simulation environment
+First checkout our pages on the [brain visualization]() and the [environment simulation]() to learn more about navigating and interacting with the panels.
 
 ### Connecting Sensory Input and Motor Output
-As soon as you load the default genome, you will see the car begin to move. This genome uses data collected from the infrared sensors to control the motors of the robot. If a sensor detects that the car is on a dark surface, a corresponding voxel in the detect_dark (also known as the [IR IPU](https://github.com/feagi/feagi/wiki/Special-Cortical-Areas#infrared-ipu)) cortical area will become active. When one of the voxels in the detect dark cortical area becomes active, which is indicated by a red color, it then activates the move forward cortical area, which then activates the motor_OPU, which controls the output of the motors. Additionally, if a robot's sensor detects it is on a bright surface, the corresponding voxel in the detect_bright cortical area (also known as the Inverse IR IPU) will become active. When active, these voxels will then activate the rotate cortical area, which activates a combination of motors that cause the robot to rotate. 
+As soon as you load the default genome, you will see the car begin to move. This genome uses data collected from the infrared sensors to control the motors of the robot. If a sensor detects that the car is on a dark surface, a corresponding voxel in the detect_dark (also known as the [IR IPU](https://github.com/feagi/feagi/wiki/Special-Cortical-Areas#infrared-ipu)) cortical area will become active. When one of the voxels in the detect dark cortical area becomes active, which is indicated by a red color. The active voxels in the detect_dark area then activate the move forward cortical area, which activates the motor_OPU, which controls the output of the motors. Additionally, if a robot's sensor detects it is on a bright surface, the corresponding voxel in the detect_bright cortical area (also known as the Inverse IR IPU) will become active. When active, these voxels will then activate the rotate cortical area, which activates a combination of motors that cause the robot to rotate. This simple circuit demonstrates the capacity to use sensory input to guide motor output.
 
 ### Resetting the Robot
 In order to demonstrate the simplest way to interact with the brain, we will use the cortical area called reset. This is a special cortical area that when activated, will put the robot back to its initial starting position. 
 1. Click on the cortical area name reset. The cortical area will be green. 
 2. Press the space bar. When the space bar is pressed any green voxels will become active and turn red. You should then see the robot return to its initial starting position on the map.
 
+### Monitoring Membrane potentials
 
-
+### Loading a different genome
 
 
 
