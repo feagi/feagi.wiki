@@ -10,20 +10,47 @@ This tutorial will detail everything needed to get feagi up and running. First w
 ``` docker compose -f feagi.yml up -d ```
 5. Open a browser and navigate to http://localhost:3000/
 6. After a few seconds, the GUI will appear 
-![image](https://user-images.githubusercontent.com/52722031/176264757-183931e2-7e31-4e6f-8611-ec4a4c4d4c2e.png)
+
+<img src="https://user-images.githubusercontent.com/52722031/176264757-183931e2-7e31-4e6f-8611-ec4a4c4d4c2e.png"  width=50% height=50%>
+
+
 ## Loading a genome
 1. For this tutorial, select the virtual robot option. You will arrive on a page that looks like this
-![image](https://user-images.githubusercontent.com/52722031/176265882-264a48ce-5299-49ce-99dd-2f046dcf3389.png)
-2. Select the default genomes option to choose from a list of preset genomes. You will then arrive on a page that looks like this. 
-![image](https://user-images.githubusercontent.com/52722031/176266487-aa9df1eb-aea9-4c7a-a83a-668ad7dd4d9b.png)
-3. For this tutorial, we will select the default genome.
-4. Once we load a genome, two main panels will be displayed. On the left hand side is an interactive representation of the Artificial brain. On the Right is the simulation environment.
+<img src="https://user-images.githubusercontent.com/52722031/176265882-264a48ce-5299-49ce-99dd-2f046dcf3389.png"  width=50% height=50%>
 
-**Pictures coming soon**
+2. Select the default genomes option to choose from a list of preset genomes. You will then arrive on a page that looks like this. 
+<img src="https://user-images.githubusercontent.com/52722031/176266487-aa9df1eb-aea9-4c7a-a83a-668ad7dd4d9b.png"  width=50% height=50%>   
+
+3. Select the default genome.
+4. You will be directed to the monitoring page where two main panels will be displayed. On the left hand side is an [interactive visualization]() of the artificial brain. On the right is the [simulation environment]().
+
+![Screen Shot 2022-07-11 at 4 09 31 PM](https://user-images.githubusercontent.com/52722031/178349613-9b91ed37-bd64-40fe-b6f9-c4d45dc01195.png)
 
 ## Interacting with the artificial brain and the simulation environment
 
-The following environment 
+As soon as you load the default genome, you will see the car begin to move. This genome uses data collected from the infrared sensors. If the sensors detect that the car is on the dark surface, the detect_dark (also known as the  works by taking input from the simulated infrared sensors and transforming that into spikes . 
+
+
+
+* Navigating 
+* Interacting with the voxels
+* clicking on a voxel
+* Stimulating a voxel
+
+2. Gazebo
+* Navigating
+* Moving the robot
+* demonstration of moving the robot on and off the whitespace and observing the changes in the IR data.
+
+3. Interacting with the brain via stimulation
+* click on the start cortical area to start the simulation
+* click on the stop cortical area to stop the simulation
+* click on the init cortical area to move the robot 
+
+
+
+
+
 
 **The remainder of the tutorial is coming next week.**
 * navigating godot and gazebo (link to the Godot and gazebo pages
