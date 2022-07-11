@@ -36,3 +36,7 @@ In order to increase system performance, the activity of neurons and synapses is
 * If no data appears after using the API check to make sure your syntax in the API call is correct. [Here] are a few examples:
 * If your syntax is correct, make sure that you are using the ID of the cortical area and not the name that is displayed in GODOT. [Here](INSERT LINK) is how to find the IDs of the cortical areas. 
 * If data still isn't loading, make sure that the cortical area has actually been activated. The software will not start sending data to granfana unless a neuron actually receives some form of input. 
+
+
+## Advanced information
+https://github.com/feagi/feagi/tree/staging/third_party/grafana
