@@ -26,7 +26,7 @@ from(bucket: "example-bucket")
 ```
 
 # Using Grafana with FEAGI
-Grafana is a tool used to get better insights into the artificial brain. This tool allows you to see the membrane potential of individual neurons and the post synaptic potentials created by each synapse. 
+Grafana is a tool used to get insights into the activity of the artificial brain. This tool allows you to see the membrane potential of individual neurons and the post synaptic potentials created by each synapse. 
 
 ## Accessing Grafana
 In order to use Grafana, first you need to [install FEAGI](https://github.com/feagi/feagi/wiki/Deployment) and [load a genome](). Once you have loaded a genome in the GUI and have FEAGI running, follow these steps:
