@@ -2,7 +2,7 @@
 Grafana is a tool for visualizing time series data regarding the membrane potentials and post synaptic potentials for individual neurons. 
 
 # Getting Started With Grafana
-Grafana is a tool used to get better insights into the artificial brain. This tool allows you to see the membrane potential of individual neurons and the post synaptic potentials created by each synapse. In order to use grafana, first you need to [install feagi](../Deployment Guide)and [load a genome](). Once those two steps are complete, you can now get started with grafana. Once you have loaded a genome in the GUI and have FEAGI running, follow these steps:
+Grafana is a tool used to get better insights into the artificial brain. This tool allows you to see the membrane potential of individual neurons and the post synaptic potentials created by each synapse. In order to use grafana, first you need to [install FEAGI](https://github.com/feagi/feagi/wiki/Deployment) and [load a genome](). Once those two steps are complete, you can now get started with grafana. Once you have loaded a genome in the GUI and have FEAGI running, follow these steps:
 1. Create a new tab or open a new browser window and navigate to http://127.0.0.1:6082. You should land on the grafana home page that looks like this 
 ![image](https://user-images.githubusercontent.com/52722031/176478665-265f1d73-7a86-4b12-b517-2a393fe0ebd7.png)
 2. Select the FEAGI brain activity analyzer from the list of dashboards.
