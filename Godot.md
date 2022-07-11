@@ -14,16 +14,17 @@ To navigate Godot use the following keys:
 * **Rotation**: A, W, S, D keys
 * **Zoom**: Q, E keys
 
-
-The red structure represents the origin in Godot. This structure shows the X, Y, Z axis. 
+The red structure represents the origin in Godot. This structure shows the X, Y, Z axis. Click on a voxel to select/ deselect it. To deselect all voxels use the fn-del keys. 
 
 # What am I looking at?
 ### Cortical Areas
-When you [load a genome](https://github.com/feagi/feagi/wiki/Tutorials#loading-a-genome), you will see clusters of voxels. Each cluster of voxels represents a cortical area. The label above each voxel represents the cortical area name (not to be confused with the cortical area ID). Parameters that define the structure and connectivity between cortical areas are defined in the [genome](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome).
+When you [load a genome](https://github.com/feagi/feagi/wiki/Tutorials#loading-a-genome), you will see clusters of voxels. Each cluster of voxels represents a cortical area. The label above each cortical area represents the cortical area name (not to be confused with the cortical area ID). Parameters that define the structure and connectivity between cortical areas are defined in the [genome](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome). The dimensions of the cortical areas defined in the genome refer to the width, length, and height of a cortical area in number of voxels. Cortical areas must have visualization enabled (see [Enable cortical areas for visualization in Godot environment](https://github.com/feagi/feagi/wiki/Godot/_edit#enable-cortical-areas-for-visualization-in-godot-environment)) to appear in the Godot environment. 
 
 ![Cortical Area and Voxel Label Godot](https://user-images.githubusercontent.com/52722031/177412067-0509f93f-1a52-4e6f-a9de-1daee6e87432.png)
 
 ### Voxels
+Each cortical are is comprised of voxels (i.e. blocks), which can be populated with neurons capable of forming synapses. As cortical activity is generated and propagates through the artificial brain, data describing the general dimensions of the area and locations of voxels with active (i.e. firing) neurons are transmitted to Godot for visualization. 
+
 In GODOT, a voxel can be one of three colors:
   * **Red**: The voxel is active
   * **Grey**: The voxel is not active
