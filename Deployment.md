@@ -79,12 +79,14 @@ feagi:
 
 ## 3. Launch Docker Desktop
 To launch docker desktop, open the application. You should see a window that looks like this
-![Screen Shot 2022-07-01 at 1 31 25 PM](https://user-images.githubusercontent.com/52722031/176945282-3fdfc4b7-f82c-4a2b-a8a1-0d6c86ac8acf.png)
+<img src="https://user-images.githubusercontent.com/52722031/176945282-3fdfc4b7-f82c-4a2b-a8a1-0d6c86ac8acf.png"  width=50% height=50%>
+
+
 
 
 On Mac you can ensure that docker desktop is running by clicking on the docker icon in the top right corner of your screen. 
 
-![Screen Shot 2022-07-01 at 1 41 38 PM](https://user-images.githubusercontent.com/52722031/176945111-016fbeae-5935-4d72-9ec3-20bba7803ee5.png)
+<img src="https://user-images.githubusercontent.com/52722031/176945111-016fbeae-5935-4d72-9ec3-20bba7803ee5.png"  width=40% height=40%>
 
 
 ## 4. Build
@@ -100,10 +102,15 @@ docker compose -f feagi.yml build
 * `docker compose -f feagi.yml up -d `
 * The -d prevents the application logs from being displayed. If you would like to see the logs, don't include the -d parameter. 
 * After running the docker compose command for the first time you should see logs that look like this:
-![Screen Shot 2022-07-01 at 1 51 34 PM](https://user-images.githubusercontent.com/52722031/176945978-f67faaee-79ff-4112-bbfc-7a2a524ab15c.png)
+
+<img src="https://user-images.githubusercontent.com/52722031/176945978-f67faaee-79ff-4112-bbfc-7a2a524ab15c.png"  width=75% height=75%>
+
 
 * To launch the application, open browser to http://localhost:3000. You should see a page that looks like this: 
-![Screen Shot 2022-07-01 at 1 49 37 PM](https://user-images.githubusercontent.com/52722031/176946338-aabb9ab5-7bdb-4103-bb95-c580fde64b04.png)
+
+
+<img src="https://user-images.githubusercontent.com/52722031/176946338-aabb9ab5-7bdb-4103-bb95-c580fde64b04.png"  width=50% height=50%>
+
 
 ## 6. Stopping the Application
 Because the application is running in the background, there are two ways to stop the application. 
