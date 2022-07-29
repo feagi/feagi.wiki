@@ -12,17 +12,17 @@ The Framework for Artificial General Intelligence (FEAGI) platform consists of c
 capabilities. All the needed software packages are containerized to provided a simple method to deploy the software using Docker. This document describes system requirements and the steps to deploy FEAGI platform. 
 
 # Requirements
-## Minimum System Requirements
+### Minimum System Requirements
 * Free storage:  5 GB
 * Memory:        16 GB
 * CPU:           4 Cores
 
-## Supported Operating Systems
+### Supported Operating Systems
 * **macOS**: Montery (12.3.1) -- M1 and Intel chips are supported
 * **Windows**: 10
 * **Linux**: Ubuntu (18.04)
 
-## Dependencies
+### Dependencies
 Click on each dependency for installation instructions
 * **[Docker](https://docs.docker.com/get-docker/)**: Desktop 4.7.1+, Engine 20.10.14+, Compose v2.4.1+
 * **[Python](https://www.python.org/downloads/)**: 3.7+
@@ -35,38 +35,26 @@ Click on each dependency for installation instructions
 * Run the command `git clone https://github.com/feagi/feagi.git`
 
 ## 2. Launch Docker Desktop
-There are multiple ways to launch docker desktop. The easiest is to search for the docker desktop application on your system and open the application. You should see a window that looks like this:
+There are multiple ways to launch docker desktop. The easiest is to search for the docker desktop application on your system and open the application. You should see a window that looks like this:  
 <img src="https://user-images.githubusercontent.com/52722031/176945282-3fdfc4b7-f82c-4a2b-a8a1-0d6c86ac8acf.png"  width=50% height=50%>
 
 
 ## 3. Build
-`
-cd [path to where feagi repo was cloned]/feagi/docker
-`
-
-`
-docker compose -f feagi.yml build
-`
+In the command line/terminal run the following commands:
+* `cd [path to where feagi repo was cloned]/feagi/docker`
+* `docker compose -f feagi.yml build`
 
 ## 4. Run
-* `docker compose -f feagi.yml up -d `
-* The -d prevents the application logs from being displayed. If you would like to see the logs, don't include the -d parameter. 
-* After running the docker compose command for the first time you should see logs that look like this:
-
-<img src="https://user-images.githubusercontent.com/52722031/176945978-f67faaee-79ff-4112-bbfc-7a2a524ab15c.png"  width=75% height=75%>
-
-
+* In the feagi/docker folder in the command line, run `docker compose -f feagi.yml up -d ` 
+* **NOTE:** The -d prevents the application logs from being displayed. If you would like to see the logs, don't include the -d parameter. 
 * To launch the application, open browser to http://localhost:3000. You should see the GUI launch page that looks like this: 
-
-
 <img src="https://user-images.githubusercontent.com/52722031/176946338-aabb9ab5-7bdb-4103-bb95-c580fde64b04.png"  width=50% height=50%>
 
-
 ## 5. Stopping the Application
-Because the application is running in the background, there are two ways to stop the application. 
-1. Run the command `docker compose -f feagi.yml down` inside the feagi/docker folder on your local system.
+Because the application is running in the background, please make sure to always make sure to stop the application when done. There are two ways to do this.
+1. Run the command `docker compose -f feagi.yml down` inside the feagi/docker folder on your local system. You will see logs indicating that the containers have been stopped. 
 ![Screen Shot 2022-07-01 at 2 03 41 PM](https://user-images.githubusercontent.com/52722031/176947412-6ebc1f3a-eb3d-4acf-999c-b6b40c20df77.png)
-2. Stop the containers in the docker desktop application
+2. Stop the containers in the docker desktop application. 
 
 # Troubleshooting
 This section displays errors that users have encountered when trying to install feagi. If you encounter an error not listed here, please create an issue and we will do our best to help resolve it. Additionally, if you encounter any errors not listed here and you resolve them yourself, please add them here to help others.
@@ -82,3 +70,6 @@ If you encounter any of the following errors, please ensure that docker desktop 
 * On Mac:  Clicking on the docker icon in the top right corner of your screen and ensure that you see "Docker Desktop is running"
 <img src="https://user-images.githubusercontent.com/52722031/176945111-016fbeae-5935-4d72-9ec3-20bba7803ee5.png"  width=40% height=40%>
 
+### Errors encountered during running
+
+* If you receive an error indicating you have a port conflict, please follow [these]() instructions on how to override FEAGI's default port mappings.
