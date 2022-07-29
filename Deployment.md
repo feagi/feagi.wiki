@@ -72,4 +72,4 @@ If you encounter any of the following errors, please ensure that docker desktop 
 
 ### Errors encountered during running
 
-* If you receive an error indicating you have a port conflict, please follow [these]() instructions on how to override FEAGI's default port mappings.
+* If you receive an error indicating you have a port conflict, please follow [these](https://github.com/feagi/feagi/wiki/Customizing-the-Environment#port-mapping) instructions on how to override FEAGI's default port mappings.
