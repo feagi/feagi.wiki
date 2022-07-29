@@ -28,7 +28,7 @@ software using Docker. This document describes system requirements and the steps
 ## Dependencies
 * **[Docker](https://docs.docker.com/get-docker/)**: Desktop 4.7.1+, Engine 20.10.14+, Compose v2.4.1+
 * **[Python](https://www.python.org/downloads/)**: 3.7+
-* **Git**:    Latest
+* **[Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)**: Latest
 
 
 # Deployment
