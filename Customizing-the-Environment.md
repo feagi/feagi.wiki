@@ -2,7 +2,6 @@
 Many of the environmental variables can be configured to enable FEAGI to have system adaptation flexibility.
 * [Port Mapping](#Port-Mapping)
 * [Volume Mapping](#Volume-Mapping)
-* 
 
 ## Port mapping
 Port mapping is done in two different files:
@@ -18,12 +17,14 @@ Volume mapping is used as part of the .yml container deployment recipes to help 
 ### Mapping example to load a custom robot sdf and custom environment mesh:
 ```
  ros-gazebo:
-    volumes:
+   volumes:
       - /your/local/path/smart-car/simulation/freenove_smart_car.sdf:/opt/source-code/freenove_4wd_car_description/models/sdf/freenove_smart_car.sdf
       - /your/local/path/smart-car/simulation/meshes:/opt/source-code/freenove_4wd_car_description/models/sdf/meshes  
- 
 ```
 
-### Mapping example to load a custom png
+### Mapping example to load a custom floor design
 
-`      - ../third_party/gazebo/smart_car/freenove_4wd_car_description/models/sdf/CustomFloorMap.png/:/opt/source-code/freenove_4wd_car_description/models/sdf/Track4.png`
+It is very easy to change the floor design in feagi. You can change the floor design to any PNG file. We have sample floor designs in `feagi/lib/gazebo_maps/`. To use one of the maps in the lib folder, add the following volume mapping into the feagi.yml file under the ors-gazebo heading and change the INSERT_FLOOR_MAP_HERE name in the mapping below with the name of the desired png.
+```
+volumes:
+   - ../lib/gazebo_maps/INSERT_FLOOR_MAP_NAME_HERE.png/:/opt/source-code/freenove_4wd_car_description/models/sdf/Track4.png`
