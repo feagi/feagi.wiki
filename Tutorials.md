@@ -11,8 +11,7 @@ This tutorial will detail everything needed to get feagi up and running. First w
 5. Open a browser and navigate to http://localhost:3000/
 6. After a few seconds, the GUI will appear 
 
-<img src="https://user-images.githubusercontent.com/52722031/176264757-183931e2-7e31-4e6f-8611-ec4a4c4d4c2e.png"  width=50% height=50%>
-
+<img src="https://user-images.githubusercontent.com/26581495/182189232-4b5ecc2b-5130-42bb-a577-c4fd1dda02de.png"  width=50% height=50%>
 
 ## Loading a genome
 1. For this tutorial, select the virtual robot option. You will arrive on a page that looks like this
