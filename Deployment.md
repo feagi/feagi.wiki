@@ -44,7 +44,7 @@ In the command line/terminal run the following commands:
 * `cd [path to where feagi repo was cloned]/feagi/docker`
 * `docker compose -f feagi.yml build`
 
-Note: If running on a Mac with Apple chipset, use feagi_apple_silicone.yml instead 
+Note: If running on a Mac with Apple chipset, substitute feagi.yml with feagi_apple_silicone.yml throughout this deployment guide.
 
 ## 4. Run
 * In the feagi/docker folder in the command line, run `docker compose -f feagi.yml up -d ` 
