@@ -18,6 +18,10 @@ This tutorial will detail everything needed to get feagi up and running. First w
 1. For this tutorial, select the virtual robot option. You will arrive on a page that looks like this
 <img src="https://user-images.githubusercontent.com/52722031/176265882-264a48ce-5299-49ce-99dd-2f046dcf3389.png"  width=50% height=50%>
 
+![image](https://user-images.githubusercontent.com/26581495/182188768-fc09bb91-d32f-43f7-8331-5da1d22b7308.png)
+
+
+
 2. Select the default genomes option to choose from a list of preset genomes. You will then arrive on a page that looks like this. 
 <img src="https://user-images.githubusercontent.com/52722031/176266487-aa9df1eb-aea9-4c7a-a83a-668ad7dd4d9b.png"  width=50% height=50%>   
 
