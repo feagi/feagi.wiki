@@ -19,12 +19,13 @@ This tutorial will detail everything needed to get feagi up and running. First w
 
 
 2. Select the sample genomes option to choose from a list of preset genomes. You will then arrive on a page that looks like this. 
-<img src="https://user-images.githubusercontent.com/52722031/176266487-aa9df1eb-aea9-4c7a-a83a-668ad7dd4d9b.png"  width=50% height=50%>   
+<img src="https://user-images.githubusercontent.com/26581495/182189457-0e249a9a-887f-44b5-9c2a-e531a2761275.png"  width=50% height=50%>   
 
 3. Select the **Base Genome**.
 4. You will be directed to the monitoring page where two main panels will be displayed. On the left hand side is an [interactive visualization]() of the artificial brain. On the right is the [simulation environment]().
 
-![Screen Shot 2022-07-11 at 4 09 31 PM](https://user-images.githubusercontent.com/26581495/182189457-0e249a9a-887f-44b5-9c2a-e531a2761275.png)
+![Screen Shot 2022-07-11 at 4 09 31 PM](https://user-images.githubusercontent.com/26581495/182190526-f2452729-18da-4ac3-b8be-4ac46d2c45d0.png)
+
 
 
 ## Interacting with the artificial brain and the simulation environment
