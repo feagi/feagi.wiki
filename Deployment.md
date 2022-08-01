@@ -18,7 +18,7 @@ capabilities. All the needed software packages are containerized to provided a s
 * CPU:           4 Cores
 
 ### Supported Operating Systems
-* **macOS**: Montery (12.3.1) -- M1 and Intel chips are supported
+* **macOS**: Montery (12.3.1) -- Apple and Intel chips are supported
 * **Windows**: 10
 * **Linux**: Ubuntu (18.04)
 
@@ -44,7 +44,7 @@ In the command line/terminal run the following commands:
 * `cd [path to where feagi repo was cloned]/feagi/docker`
 * `docker compose -f feagi.yml build`
 
-Note: If running on a Mac with M1 or M2 chipset, use feagi_apple_silicone.yml instead 
+Note: If running on a Mac with Apple chipset, use feagi_apple_silicone.yml instead 
 
 ## 4. Run
 * In the feagi/docker folder in the command line, run `docker compose -f feagi.yml up -d ` 
