@@ -1,20 +1,23 @@
 # Outline
 * [Overview](#Overview)
-* [Navigating Godot](#Navigating-The-Brain-Visualizer)
+* [Navigating The Brain Visualizer](#Navigating-The-Brain-Visualizer)
 * [What am I looking at?](#What-am-I-looking-at?)
 
 # Overview
-Godot is a game engine that allows us to create a 3D interactive environment in which to visualize the artificial brain. 
+Godot is a game engine that allows us to create a 3D interactive environment in which to visualize the artificial brain. Our interactive brain visualizer allows users to visualize the structure and function of the artificial brain, as well as providing stimulation capabilities to individual regions of the artificial brain.
 
 # Navigating The Brain Visualizer
-The artificial brain simulation is interactive. To make navigation of the brain simulation and body simulation distinct, we use different mechanisms to navigate Gazebo and Godot. To interact with Godot, use they keyboard to navigate the artificial brain simulation. To interact with gazebo, use your mouse and scroll bar. 
+The artificial brain simulation is interactive. To make navigation of the interactive brain simulation and the environment simulation distinct, we use different navigation mechanisms for each. To interact with the brain visualizer, use the keyboard. To interact with the environment simulation, use your mouse and scroll bar. 
 
-To navigate Godot use the following keys:
+To navigate the interactive brain visualizer use the following keys:
 * **Translation**: up, down, left, and right arrows
 * **Rotation**: A, W, S, D keys
 * **Zoom**: Q, E keys
+* **Voxel selection:** Click on a voxel using the mouse to select/ deselect it
+* **Voxel deselection:** To deselect all voxels use the fn-del keys 
+* **Voxel Activation:** space bar
 
-The red structure represents the origin in Godot. This structure shows the X, Y, Z axis. Click on a voxel to select/ deselect it. To deselect all voxels use the fn-del keys. 
+The red structure represents the origin in Godot. This structure shows the X, Y, Z axis. 
 
 # What am I looking at?
 ### Cortical Areas
@@ -25,7 +28,7 @@ When you [load a genome](https://github.com/feagi/feagi/wiki/Tutorials#loading-a
 ### Voxels
 Each cortical are is comprised of voxels (i.e. blocks), which can be populated with neurons capable of forming synapses. As cortical activity is generated and propagates through the artificial brain, data describing the general dimensions of the area and locations of voxels with active (i.e. firing) neurons are transmitted to Godot for visualization. 
 
-In GODOT, a voxel can be one of three colors:
+In the Interactive Brain Visualizer, a voxel can be one of three colors:
   * **Red**: The voxel is active
   * **Grey**: The voxel is not active
   * **Green**: If the space bar is pressed, the green voxels will become activated on the next burst
