@@ -2,13 +2,13 @@ Embodiment is essential to testing the functionality of brain circuitry, whether
 
 # Introduction to the Simulation environment 
 ## Gazebo Simulation Environment
-FEAGI currently supports integration with [Gazebo](https://gazebosim.org/home), which is 3D robotics simulator.
+FEAGI currently supports integration with [Gazebo](https://gazebosim.org/home), which is 3D environment simulator.
 Features of Gazebo:
 * Supports user interaction with the environment and objects within the environment.
 * User can add and manipulate objects within the simulated environment 
 * Integration with [ROS](https://www.ros.org) to help create custom robot applications
 
-## How to interact with Gazebo
+## How to interact with the Environment Simulation 
 For those who are unfamiliar with gazebo, here are the most important controls to interact with the simulation environment. 
 * Scroll up: zoom in and zoom out
 * Click and drag: move the camera left, right, forward, and backward
