@@ -9,11 +9,10 @@ The wiki will provide information for anyone interested in using the FEAGi platf
 * [Introductory Tutorials](https://github.com/feagi/feagi/wiki/Tutorials)  
 * [Using the APIs](https://github.com/feagi/feagi/wiki/APIs)  
 * [Brain Visualization and Embodiment Tools](https://github.com/feagi/feagi/wiki/Tools)
-  * [Brain Visualizer](https://github.com/feagi/feagi/wiki/Godot)   
-  * [Simulation](https://github.com/feagi/feagi/wiki/Gazebo)  
-  * [Brain Activity Monitor](https://github.com/feagi/feagi/wiki/Grafana)  
-  * [Brain Connectivity Visualizations](https://github.com/feagi/feagi/wiki/Visualizing-Connections) 
-* Connecting a Physical Robot
+  * [Interactive Brain Visualizer](https://github.com/feagi/feagi/wiki/Interactive-Brain-Visualizer)   
+  * [Brain Activity Monitor](https://github.com/feagi/feagi/wiki/Brain-Activity-Monitor)  
+  * [Environment Simulation](https://github.com/feagi/feagi/wiki/Enviroment-Simulation)  
+  * [Visualizing Connections](https://github.com/feagi/feagi/wiki/Visualizing-Connections)  
 
 ## Creating Your Own Genomes
 * [Interpreting a Genome](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome)  
