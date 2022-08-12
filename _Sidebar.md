@@ -7,7 +7,7 @@
 * [Using the APIs](https://github.com/feagi/feagi/wiki/APIs)  
 * [Brain Visualization and Embodiment Tools](https://github.com/feagi/feagi/wiki/Tools)
   * [Interactive Brain Visualizer](https://github.com/feagi/feagi/wiki/Interactive-Brain-Visualizer)   
-  * [grafana](https://github.com/feagi/feagi/wiki/Grafana)  
+  * [grafana](https://github.com/feagi/feagi/wiki/Brain-Activity-Monitor)  
   * [gazebo](https://github.com/feagi/feagi/wiki/Gazebo)  
   * [Visualizing Connections](https://github.com/feagi/feagi/wiki/Visualizing-Connections)  
 
