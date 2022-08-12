@@ -8,7 +8,7 @@
 * [Brain Visualization and Embodiment Tools](https://github.com/feagi/feagi/wiki/Tools)
   * [Interactive Brain Visualizer](https://github.com/feagi/feagi/wiki/Interactive-Brain-Visualizer)   
   * [Brain Activity Monitor](https://github.com/feagi/feagi/wiki/Brain-Activity-Monitor)  
-  * [gazebo](https://github.com/feagi/feagi/wiki/Gazebo)  
+  * [Environment Simulation](https://github.com/feagi/feagi/wiki/Enviroment-Simulation)  
   * [Visualizing Connections](https://github.com/feagi/feagi/wiki/Visualizing-Connections)  
 
 
