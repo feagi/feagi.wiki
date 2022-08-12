@@ -1,12 +1,12 @@
 # Outline
 * [Overview](#Overview)
-* [Navigating Godot](#Navigating-Godot)
+* [Navigating Godot](#Navigating-The-Brain-Visualizer)
 * [What am I looking at?](#What-am-I-looking-at?)
 
 # Overview
 Godot is a game engine that allows us to create a 3D interactive environment in which to visualize the artificial brain. 
 
-# Navigating Godot
+# Navigating The Brain Visualizer
 The artificial brain simulation is interactive. To make navigation of the brain simulation and body simulation distinct, we use different mechanisms to navigate Gazebo and Godot. To interact with Godot, use they keyboard to navigate the artificial brain simulation. To interact with gazebo, use your mouse and scroll bar. 
 
 To navigate Godot use the following keys:
