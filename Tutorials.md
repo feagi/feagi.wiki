@@ -28,7 +28,7 @@ This tutorial will detail everything needed to get feagi up and running. First w
 
 
 ## Interacting with the artificial brain and the simulation environment
-First checkout our pages on the [brain visualization]() and the [environment simulation]() to learn more about navigating and interacting with the panels.
+First checkout our pages on the [Interactive Brain Visualizer](Interactive-Brain-Visualizer) and the [Environment Simulation](Environment Simulation) to learn more about navigating and interacting with the panels.
 
 ### Connecting Sensory Input and Motor Output
 As soon as you load the default genome, you will see the car begin to move. This genome uses data collected from the infrared sensors to control the motors of the robot. If a sensor detects that the car is on a dark surface, a corresponding voxel in the detect_dark (also known as the [IR IPU](https://github.com/feagi/feagi/wiki/Special-Cortical-Areas#infrared-ipu)) cortical area will become active. When one of the voxels in the detect dark cortical area becomes active, which is indicated by a red color. The active voxels in the detect_dark area then activate the move forward cortical area, which activates the motor_OPU, which controls the output of the motors. Additionally, if a robot's sensor detects it is on a bright surface, the corresponding voxel in the detect_bright cortical area (also known as the Inverse IR IPU) will become active. When active, these voxels will then activate the rotate cortical area, which activates a combination of motors that cause the robot to rotate. This simple circuit demonstrates the capacity to use sensory input to guide motor output.
