@@ -3,7 +3,7 @@ These tutorials are intended to provide an introduction to some of the most impo
 # Tutorial 1: Getting started with FEAGI
 This tutorial will detail everything needed to get feagi up and running. First we will review launching the gui, how to load a genome onto a virtual robot, and review some of the terminology used across the platform and throughout the documentation. VIDEO COMING SOON
 ## Launching the GUI
-1. If you haven't yet cloned and built the feagi repository, please follow the instructions listed in the [Deployment Guide](https://github.com/feagi/feagi/wiki/Deployment)
+1. If you haven't yet cloned and built the FEAGI repository, please follow the instructions listed in the [Deployment Guide](Deployment-Guide)
 2. In the command line, navigate to the feagi folder on your local device.
 3. Change the directory to the docker folder by executing the command ```cd docker```
 4. Create an instance of the application by running the command
@@ -14,15 +14,21 @@ This tutorial will detail everything needed to get feagi up and running. First w
 <img src="https://user-images.githubusercontent.com/26581495/182189232-4b5ecc2b-5130-42bb-a577-c4fd1dda02de.png"  width=50% height=50%>
 
 ## Loading a genome
-1. For this tutorial, select the virtual robot option. You will arrive on a page that looks like this
+1. For this tutorial, select the virtual robot option.
+2.  You will then arrive on the Select Environment Map page. Select the checkerboard map
+<img src="https://user-images.githubusercontent.com/52722031/184401947-ffc23d60-e9d1-4b85-a9af-5b8bbf69385c.png"  width=50% height=50%>
+  
+3. You will now see the select a robot page. Select the smart car robot.
+<img src="https://user-images.githubusercontent.com/52722031/184402718-278dd2fd-c90f-4790-be47-b72a25159779.png"  width=50% height=50%>
+  
+4. Now we will see the genome mode selection page. Select the Sample Genomes option.
 <img src="https://user-images.githubusercontent.com/26581495/182188768-fc09bb91-d32f-43f7-8331-5da1d22b7308.png"  width=50% height=50%>
 
 
-2. Select the sample genomes option to choose from a list of preset genomes. You will then arrive on a page that looks like this. 
+5.  You will then arrive on a page giving you options of sample genome. Select the tutorial 1 genome. 
 <img src="https://user-images.githubusercontent.com/26581495/182189457-0e249a9a-887f-44b5-9c2a-e531a2761275.png"  width=50% height=50%>   
 
-3. Select the **Base Genome**.
-4. You will be directed to the monitoring page where two main panels will be displayed. On the left hand side is the [interactive brain visualizer](Interactive-Brain-Visualizer). On the right is the [environment simulation](Environment-Simulation).
+6. You will be directed to the monitoring page where two main panels will be displayed. On the left hand side is the [interactive brain visualizer](Interactive-Brain-Visualizer). On the right is the [environment simulation](Environment-Simulation).
 
 ![Screen Shot 2022-07-11 at 4 09 31 PM](https://user-images.githubusercontent.com/52722031/178349613-9b91ed37-bd64-40fe-b6f9-c4d45dc01195.png)
 
