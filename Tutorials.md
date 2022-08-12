@@ -1,4 +1,4 @@
-These tutorials are intended to provide an introduction to some of the most important features in FEAGI. All tutorials assume you have already cloned the GitHub repository. If you haven't done that yet, please follow [these](https://github.com/feagi/feagi/wiki/Deployment-(for-the-public)) instructions.
+These tutorials are intended to provide an introduction to some of the most important features in FEAGI. All tutorials assume you have already cloned the GitHub repository. If you haven't done that yet, please follow [these](Deployment-Guide) instructions.
 
 # Tutorial 1: Getting started with FEAGI
 This tutorial will detail everything needed to get feagi up and running. First we will review launching the gui, how to load a genome onto a virtual robot, and review some of the terminology used across the platform and throughout the documentation. VIDEO COMING SOON
