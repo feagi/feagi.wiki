@@ -12,7 +12,7 @@ INPUT A | INPUT B | OUTPUT
 To create the AND gate, follow the steps below: 
 1. create two source neurons using the "add new cortical area" feature
 2. create one indicator neuron using the "add new cortical area" feature
-3. make an excitatory connection between the afferent two source neuron and the efferent indicator using the add feature in "efferent mappings" and the rule "block_to_block" in "mapping definitions"
+3. make an excitatory connection between the two **afferent** source neurons and the **efferent** indicator using the add feature in "efferent mappings" and the rule "block_to_block" in "mapping definitions"
 4. set the firing threshold (FT) of the indicator neuron to be **greater** than the individual postsynaptic potential (PSP) of the source neuron (so that only when the two source neurons fire, the indicator fires)
 
 ex: FT > PSP1, FT > PSP2
@@ -21,9 +21,9 @@ ex: FT > PSP1, FT > PSP2
 
 ex: PSP1 + PSP2 > FT
 
-5. set an appropriate leak value for the indicator neuron so that multiple stimulations from one source neuron will not activate the indicator (indicator fires exclusively when TWO inputs are activated)
+5. set an appropriate leak coefficient value for the indicator neuron so that multiple stimulations from one source neuron will not activate the indicator (indicator fires exclusively when TWO inputs are activated)
 
-ex: leak value > PSP1 or PSP2, leak value < PSP1 + PSP2
+ex: leak coefficient > PSP1 or PSP2, leak value < PSP1 + PSP2
 
 6. check if the gate is behaving correctly using the truth table
 
@@ -41,7 +41,7 @@ INPUT A | INPUT B | OUTPUT
 To create the OR gate, follow the steps below: 
 1. create two source neurons using the "add new cortical area" feature
 2. create one indicator neuron using the "add new cortical area" feature
-3. make an excitatory connection between the two source neuron and the indicator using the add feature in "efferent mappings" and the rule "block_to_block" in "mapping definitions"
+3. make an excitatory connection between the two **afferent** source neurons and the **efferent** indicator using the add feature in "efferent mappings" and the rule "block_to_block" in "mapping definitions"
 4. set the postsynaptic potential of the individual source neuron to be **greater** the firing threshold of the indicator (firing of either source neuron triggers the firing of the indicator)
 
 ex: PSP1 > FT, PSP2 > FT
@@ -63,12 +63,15 @@ To create the XOR gate, follow the steps below:
 1. create two source neurons using the "add new cortical area" feature
 2. create two intermediate neurons using the "add new cortical area" feature
 3. create one indicator neuron using the "add new cortical area" feature
-4. make an excitatory connection between the two source neurons and two intermediate neurons 
-5. make an excitatory connection between one intermediate neuron (excitatory intermediate neuron) and the indicator
-6. make an inhibitory connection between one intermediate neuron (inhibitory intermediate neuron) and the indicator
-7. set the FT of the excitatory intermediate neuron to be **equal to or less than** the PSP of the 
-
-check if the gate is behaving correctly using the truth table
+4. make an excitatory connection between the two **afferent** source neurons and the two **efferent** intermediate neurons using the add feature in "efferent mappings" and the rule "block_to_block" in "mapping definitions"
+5. make an excitatory connection between one **afferent** intermediate neuron (excitatory intermediate neuron) and the **efferent** indicator using the add feature in "efferent mappings" and the rule "block_to_block" in "mapping definitions"
+6. make an inhibitory connection between one **afferent** intermediate neuron (inhibitory intermediate neuron) and the **efferent** indicator using the add feature in "efferent mappings", the rule "block_to_block" and a **negative** PSP multiplier value in "mapping definitions"
+7. set the FT of the excitatory intermediate neuron to be **equal to or less than** the PSP of the one source neuron
+8. set the FT of the inhibitory intermediate neuron to be **equal** to the **sum** of the PSP of the two source neurons (better if the two source neurons have the same PSP value)
+9. set the leak coefficient value of the inhibitory intermediate neuron to be **equal** to the PSP of one source neuron
+10. set the PSP of the excitatory intermediate neuron to be **greater** than the FT of the indicator neuron
+11. set the PSP of the inhibitory intermediate neuron to be **greater** than **both** the FT of the indicator neuron and the PSP of the excitatory intermediate neuron
+12. check if the gate is behaving correctly using the truth table
 # Tutorial 4: NOR Gate
 XOR gate is a circuit that outputs a logical “1” only when the two inputs are "0".
 
