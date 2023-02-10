@@ -12,6 +12,9 @@ INPUT A | INPUT B | OUTPUT
 To create the AND gate, follow the steps below: 
 1. create two source neurons using the "add new cortical area" feature
 2. create an indicator neuron using the "add new cortical area" feature
+
+![Screenshot 2023-02-10 at 4 22 38 PM](https://user-images.githubusercontent.com/116827870/218199977-77c112da-8c4d-4f95-8cee-1ddaf9673365.png)
+
 3. set the firing threshold (FT) of the indicator neuron to be greater than the individual postsynaptic potential (PSP) of the source neuron (so that only when the two source neurons fire, the indicator fires)
 
 ex: FT > PSP1, FT > PSP2
