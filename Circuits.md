@@ -12,7 +12,7 @@ INPUT A | INPUT B | OUTPUT
 To create the AND gate, follow the steps below: 
 1. create two source neurons using the "add new cortical area" feature
 2. create one indicator neuron using the "add new cortical area" feature
-3. make an excitatory connection between the two source neuron and the indicator using the add feature in "efferent mappings" and "block_to_block" in "mapping definitions"
+3. make an excitatory connection between the two source neuron and the indicator using the add feature in "efferent mappings" and the rule "block_to_block" in "mapping definitions"
 4. set the firing threshold (FT) of the indicator neuron to be **greater** than the individual postsynaptic potential (PSP) of the source neuron (so that only when the two source neurons fire, the indicator fires)
 
 ex: FT > PSP1, FT > PSP2
@@ -41,11 +41,12 @@ INPUT A | INPUT B | OUTPUT
 To create the OR gate, follow the steps below: 
 1. create two source neurons using the "add new cortical area" feature
 2. create one indicator neuron using the "add new cortical area" feature
-3. set the postsynaptic potential of the individual source neuron to be **greater** the firing threshold of the indicator (firing of either source neuron triggers the firing of the indicator)
+3. make an excitatory connection between the two source neuron and the indicator using the add feature in "efferent mappings" and the rule "block_to_block" in "mapping definitions"
+4. set the postsynaptic potential of the individual source neuron to be **greater** the firing threshold of the indicator (firing of either source neuron triggers the firing of the indicator)
 
 ex: PSP1 > FT, PSP2 > FT
 
-4. check if the gate is behaving correctly using the truth table
+5. check if the gate is behaving correctly using the truth table
 
 ![OR gate](https://user-images.githubusercontent.com/116827870/218203180-ec5354c2-b6b6-443a-8f02-187dfe2c6d93.gif)
 
