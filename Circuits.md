@@ -4,8 +4,10 @@ These tutorials are intended to guide you through how to create the most common 
 1. create two source neurons
 2. create an indicator neuron
 3. set the firing threshold (FT) of the indicator neuron to be greater than the individual postsynaptic potential (PSP)of the source neuron (so that only when the two source neurons fire, the indicator fires)
+
 ex: FT > PSP1, FT > PSP2
 4. set the postsynaptic potential of the source neurons so that only the sum of both source neuron firing can initiate the firing of indicator)
+
 ex: PSP1 + PSP2 > FT
 5. set an appropriate leak for the indicator neuron
 # Tutorial 2: OR Gate
