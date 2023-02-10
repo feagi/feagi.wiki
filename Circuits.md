@@ -65,7 +65,7 @@ To create the XOR gate, follow the steps below:
 3. create one indicator neuron using the "add new cortical area" feature
 4. make an excitatory connection between the two **afferent** source neurons and the two **efferent** intermediate neurons using the add feature in "efferent mappings" and the rule "block_to_block" in "mapping definitions"
 5. make an excitatory connection between one **afferent** intermediate neuron (excitatory intermediate neuron) and the **efferent** indicator using the add feature in "efferent mappings" and the rule "block_to_block" in "mapping definitions"
-6. make an inhibitory connection between one **afferent** intermediate neuron (inhibitory intermediate neuron) and the **efferent** indicator using the add feature in "efferent mappings", the rule "block_to_block" and a **negative** PSP multiplier value in "mapping definitions"
+6. make an inhibitory connection between one **afferent** intermediate neuron (inhibitory intermediate neuron) and the **efferent** indicator using the add feature in "efferent mappings" and the rule "block_to_block" and setting a **negative** PSP multiplier value in "mapping definitions"
 7. set the FT of the excitatory intermediate neuron to be **equal to or less than** the PSP of the one source neuron
 8. set the FT of the inhibitory intermediate neuron to be **equal** to the **sum** of the PSP of the two source neurons (better if the two source neurons have the same PSP value)
 9. set the leak coefficient value of the inhibitory intermediate neuron to be **equal** to the PSP of one source neuron
@@ -84,3 +84,13 @@ INPUT A | INPUT B | OUTPUT
 0 | 1 | 0
 1 | 0 | 0
 1 | 1 | 0
+
+To create the XOR gate, follow the steps below: 
+1. create two source neurons using the "add new cortical area" feature
+2. create one indicator neuron using the "add new cortical area" feature
+3. make an excitatory connection between the **afferent** "brain_power" and the **efferent** indicator neuron using the add feature in "efferent mappings" and the rule "block_to_block" in "mapping definitions" (so that the indicator is always on)
+4. make inhibitory connections between the two **afferent** source neurons and the **efferent** indicator neuron using the add feature in "efferent mappings" and the rule "block_to_block" and setting a **negative** PSP multiplier value in "mapping definitions"
+5. set the FT of the indicator to be **less** than the PSP of the source neuron
+6. check if the gate is behaving correctly using the truth table
+
+![NOR](https://user-images.githubusercontent.com/116827870/218217739-ad085d80-f6b4-4a44-86d2-144c8cea2ed6.gif)
