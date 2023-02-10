@@ -13,9 +13,13 @@ To create the AND gate, follow the steps below:
 1. create two source neurons using the "add new cortical area" feature
 2. create an indicator neuron using the "add new cortical area" feature
 3. set the firing threshold (FT) of the indicator neuron to be greater than the individual postsynaptic potential (PSP) of the source neuron (so that only when the two source neurons fire, the indicator fires)
+
 ex: FT > PSP1, FT > PSP2
+
 4. set the postsynaptic potential of the source neurons so that only the sum of both source neuron firing can initiate the firing of indicator
+
 ex: PSP1 + PSP2 > FT
+
 5. set an appropriate leak for the indicator neuron so that multiple stimulations from one source neuron will not activate the indicator (indicator fires exclusively when TWO inputs are there)
 6. check if the gate is behaving correctly using the truth table
 
@@ -33,7 +37,9 @@ INPUT A | INPUT B | OUTPUT
 1. create two source neurons using the "add new cortical area" feature
 2. create an indicator neuron using the "add new cortical area" feature
 3. set the postsynaptic potential of the individual source neuron to be greater the firing threshold of the indicator (firing of either source neuron triggers the firing of the indicator)
+
 ex: PSP1 > FT, PSP2 > FT
+
 4. check if the gate is behaving correctly using the truth table
 # Tutorial 3: XOR Gate
 XOR gate is a circuit that outputs a logical “1” if the two inputs are different values.
