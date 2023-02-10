@@ -94,3 +94,15 @@ To create the XOR gate, follow the steps below:
 6. check if the gate is behaving correctly using the truth table
 
 ![NOR](https://user-images.githubusercontent.com/116827870/218217739-ad085d80-f6b4-4a44-86d2-144c8cea2ed6.gif)
+
+# Tutorial 5: SR Latch NOR
+
+S | R | Q | Q
+-- | -- | -- | --
+0 | 0 | 1 0 | 0 1
+0 | 1 | 0 | 1
+1 | 0 | 1 | 0
+1 | 1 | 0 | 0
+
+To create the SR latch with NOR gates, follow the steps below: 
+
