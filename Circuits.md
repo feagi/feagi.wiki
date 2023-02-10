@@ -95,7 +95,7 @@ To create the XOR gate, follow the steps below:
 
 ![NOR](https://user-images.githubusercontent.com/116827870/218217739-ad085d80-f6b4-4a44-86d2-144c8cea2ed6.gif)
 
-# Tutorial 5: SR Latch NOR
+# Tutorial 5: SR Latch (NOR gates)
 
 S | R | Q | Q
 -- | -- | -- | --
