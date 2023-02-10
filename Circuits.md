@@ -12,10 +12,8 @@ INPUT A | INPUT B | OUTPUT
 To create the AND gate, follow the steps below: 
 1. create two source neurons using the "add new cortical area" feature
 2. create an indicator neuron using the "add new cortical area" feature
-
-![Screenshot 2023-02-10 at 4 22 38 PM](https://user-images.githubusercontent.com/116827870/218199977-77c112da-8c4d-4f95-8cee-1ddaf9673365.png)
-
-3. set the firing threshold (FT) of the indicator neuron to be greater than the individual postsynaptic potential (PSP) of the source neuron (so that only when the two source neurons fire, the indicator fires)
+3. make an excitatory connection between the two source neuron and the indicator using the add feature in "efferent mappings"
+4. set the firing threshold (FT) of the indicator neuron to be greater than the individual postsynaptic potential (PSP) of the source neuron (so that only when the two source neurons fire, the indicator fires)
 
 ex: FT > PSP1, FT > PSP2
 
@@ -37,6 +35,7 @@ INPUT A | INPUT B | OUTPUT
 1 | 0 | 1
 1 | 1 | 1
 
+To create the OR gate, follow the steps below: 
 1. create two source neurons using the "add new cortical area" feature
 2. create an indicator neuron using the "add new cortical area" feature
 3. set the postsynaptic potential of the individual source neuron to be greater the firing threshold of the indicator (firing of either source neuron triggers the firing of the indicator)
@@ -44,6 +43,9 @@ INPUT A | INPUT B | OUTPUT
 ex: PSP1 > FT, PSP2 > FT
 
 4. check if the gate is behaving correctly using the truth table
+
+![OR gate](https://user-images.githubusercontent.com/116827870/218203180-ec5354c2-b6b6-443a-8f02-187dfe2c6d93.gif)
+
 # Tutorial 3: XOR Gate
 XOR gate is a circuit that outputs a logical “1” if the two inputs are different values.
 INPUT A | INPUT B | OUTPUT
@@ -52,6 +54,14 @@ INPUT A | INPUT B | OUTPUT
 0 | 1 | 1
 1 | 0 | 1
 1 | 1 | 0
+
+To create the XOR gate, follow the steps below: 
+1. create two source neurons using the "add new cortical area" feature
+2. create two intermediate neurons using the "add new cortical area" feature
+3. create an indicator neuron using the "add new cortical area" feature
+4. connect 
+5. 
+6. check if the gate is behaving correctly using the truth table
 # Tutorial 4: NOR Gate
 XOR gate is a circuit that outputs a logical “1” only when the two inputs are "0".
 
