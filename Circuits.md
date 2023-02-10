@@ -21,7 +21,10 @@ ex: FT > PSP1, FT > PSP2
 
 ex: PSP1 + PSP2 > FT
 
-5. set an appropriate leak for the indicator neuron so that multiple stimulations from one source neuron will not activate the indicator (indicator fires exclusively when TWO inputs are there)
+5. set an appropriate leak value for the indicator neuron so that multiple stimulations from one source neuron will not activate the indicator (indicator fires exclusively when TWO inputs are there)
+
+ex: leak value > PSP1 or PSP2, leak value < PSP1 + PSP2
+
 6. check if the gate is behaving correctly using the truth table
 
 ![and gate](https://user-images.githubusercontent.com/116827870/218196938-3fce24b4-c48d-4ccb-b095-5159b7e3fba0.gif)
