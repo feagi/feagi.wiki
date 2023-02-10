@@ -72,6 +72,9 @@ To create the XOR gate, follow the steps below:
 10. set the PSP of the excitatory intermediate neuron to be **greater** than the FT of the indicator neuron
 11. set the PSP of the inhibitory intermediate neuron to be **greater** than **both** the FT of the indicator neuron and the PSP of the excitatory intermediate neuron
 12. check if the gate is behaving correctly using the truth table
+
+![XOR](https://user-images.githubusercontent.com/116827870/218211473-e84eda0a-7c8a-4d62-be2a-2311544350cb.gif)
+
 # Tutorial 4: NOR Gate
 XOR gate is a circuit that outputs a logical “1” only when the two inputs are "0".
 
