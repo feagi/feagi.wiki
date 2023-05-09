@@ -45,3 +45,43 @@ A voxel becomes green when clicked. To stimulate the green voxels, press the spa
 * Neuron Morphologies: Here you can find all the mapping rules. The add button allows you to create new mapping rules.
 
 # Parameters Definition
+
+
+Parameters | Definition
+-- | --
+Voxel Neuron Density |  
+Synaptic Attractivity |  
+Postsynaptic Potential |  
+PSP Max | The maximum PSP the neuron can send (applicable in LTP/plasticity/learning)
+Plasticity Constant |  
+Firing Threshold | The threshold at which the action potential is generated (result of incoming PSP)
+Refractory Period | How many bursts that neuron will rest for after every action potential
+Leak Constant | How much the membrane potential will go down by (incoming PSP - leak constant = membrane potential)
+Leak Variability |  
+Threshold_inc |  
+Consecutive Fire Count | How many times the neuron will fire consecutively (related to snooze period)
+Snooze Period | How many times the neuron will rest for after firing consecutively (
+Degeneracy Constant |  
+PSP Uniformity | Whether if the PSP that the neuron will be sending are going to be distributed (TRUE = the postsynaptic potential will be divided among the number of downstream destinations)(False = the postsynaptic potential you set will not be divided)
+Charge Accumulation | Whether the incoming PSP will accumulate in the neuron(TRUE = PSP will accumulate)(FALSE = if incoming PSP does not exceed firing threshold, it will not change the membrane threshold/will not accumulate)
+
+
+
+Parameters | Definition
+-- | --
+Voxel Neuron Density |  
+Synaptic Attractivity |  
+Postsynaptic Potential |  
+PSP Max | The maximum PSP the neuron can send (applicable in LTP/plasticity/learning)
+Plasticity Constant |  
+Firing Threshold | The threshold at which the action potential is generated (result of incoming PSP)
+Refractory Period | How many bursts that neuron will rest for after every action potential
+Leak Constant | How much the membrane potential will go down by (incoming PSP - leak constant = membrane potential)
+Leak Variability |  
+Threshold_inc |  
+Consecutive Fire Count | How many times the neuron will fire consecutively (related to snooze period)
+Snooze Period | How many times the neuron will rest for after firing consecutively (
+Degeneracy Constant |  
+PSP Uniformity | Whether if the PSP that the neuron will be sending are going to be distributed (TRUE = the postsynaptic potential will be divided among the number of downstream destinations)(False = the postsynaptic potential you set will not be divided)
+Charge Accumulation | Whether the incoming PSP will accumulate in the neuron(TRUE = PSP will accumulate)(FALSE = if incoming PSP does not exceed firing threshold, it will not change the membrane threshold/will not accumulate)
+
