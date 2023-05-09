@@ -11,9 +11,9 @@ Godot is a game engine that allows us to create a 3D interactive environment in 
 The artificial brain simulation is interactive. To make navigation of the interactive brain simulation and the environment simulation distinct, we use different navigation mechanisms for each. To interact with the brain visualizer, use the keyboard. To interact with the environment simulation, use your mouse and scroll bar. 
 
 To navigate the interactive brain visualizer use the following keys:
-* **Translation**: up, down, left, and right arrows
+* **Translation**: left and right arrows, Q and E keys
 * **Rotation**: A, W, S, D keys
-* **Zoom**: Q, E keys
+* **Zoom**: up and down arrows 
 * **Voxel selection:** Click on a voxel using the mouse to select/ deselect it
 * **Voxel deselection:** To deselect all voxels use the fn-del keys 
 * **Voxel Activation:** space bar
