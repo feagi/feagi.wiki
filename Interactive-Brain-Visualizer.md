@@ -3,7 +3,7 @@
 * [Navigating The Brain Visualizer](#Navigating-The-Brain-Visualizer)
 * [What am I looking at?](#What-am-I-looking-at?)
 * [Menu Functions](#Menu-Functions)
-* [Parameters Definition](#Parameters Definition)
+* [Parameters Definition](#Parameters-Definition)
 
 # Overview
 Godot is a game engine that allows us to create a 3D interactive environment in which to visualize the artificial brain. Our interactive brain visualizer allows users to visualize the structure and function of the artificial brain, as well as providing stimulation capabilities to individual regions of the artificial brain.
