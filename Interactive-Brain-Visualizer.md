@@ -42,3 +42,4 @@ A voxel becomes green when clicked. To stimulate the green voxels, press the spa
 * System Refresh Rate: the maximum rate at which the neurons are firing in the system?
 * Cortical Area: Here you can look at all cortical areas. The add button allows you to create new cortical area
 * Neuron Morphologies: Here you can find all the mapping rules. The add button allows you to create new mapping rules.
+
