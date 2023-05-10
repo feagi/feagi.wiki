@@ -39,10 +39,11 @@ In the Interactive Brain Visualizer, a voxel can be one of three colors:
 
 A voxel becomes green when clicked. To stimulate the green voxels, press the space bar. They will then turn red on the subsequent burst. To deselect all selected voxels, press the fn-delete keys at the same time. 
 
-### Menu Functions
-* System Refresh Rate: the maximum rate at which the neurons are firing in the system?
-* Cortical Area: Here you can look at all cortical areas. The add button allows you to create new cortical area
-* Neuron Morphologies: Here you can find all the mapping rules. The add button allows you to create new mapping rules.
+# Top Panel Functions
+* Genome: the name of the genome file you loaded
+* System Refresh Rate: the maximum rate at which the neurons are firing in the system
+* Cortical Area: Here you can look at all cortical areas. The add button allows you to create new cortical area. Please follow the tutorial here to learn about how to create cortical areas.
+* Neuron Morphologies: Here you can find all the mapping rules. The add button allows you to create new mapping rules. Please follow the tutorial here to learn about how to create cortical areas.
 
 # Neuron Parameters Definition
 
