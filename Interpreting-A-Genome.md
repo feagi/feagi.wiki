@@ -9,7 +9,7 @@
     * Encoding ID
     * Value Type
   * Examples
-* Neuron Morphologies](#Neuron-Morphologies]
+* [Neuron Morphologies](#Neuron-Morphologies]
 * Species
 
 
