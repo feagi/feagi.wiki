@@ -23,4 +23,4 @@
 * [Creating a Simulation Using ROS2 and Gazebo](https://github.com/feagi/feagi/wiki/Creating-a-Simulation-with-ROS2-and-Gazebo)
 ## Physical Robot Tutorials
 ## Creating Your Own Neuronal Circuits
-* [Logic Gates](https://github.com/feagi/feagi/wiki/Logic-Gates)
+* [Logic Gates](https://github.com/feagi/feagi/wiki/Circuits)
