@@ -2,7 +2,7 @@ Welcome to FEAGI!
 
 FEAGI stands Framework for Evolutionary Artificial General Intelligence. It is built as a neurorobotics platform to enable neuroscience concepts be realized in robot embodiments that can be in the form of a simulation or physical robot.
 
-The wiki will provide information for anyone interested in using the FEAGi platform. We have introductory tutorials and information for those interested in contributing to or learning about feagi. Here you will find information about installing, launching, and using the FEAGI platform to create an artificial brain.
+The wiki will provide information for anyone who is interested in using the FEAGi platform. We have introductory tutorials and information for those who are interested in contributing to or learning about feagi. Here, you will find information about installing, launching, and using the FEAGI platform to create an artificial brain.
 # Platform Overview and Architecture
 * [System Overview](https://github.com/feagi/feagi/wiki/System-Overview)
 * [Terminology](https://github.com/feagi/feagi/wiki/Terminology)
