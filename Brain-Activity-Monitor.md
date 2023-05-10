@@ -1,9 +1,9 @@
 # Overview
 * [What is the Brain Activity Monitor](#What-is-the-Brain-Activity-Monitor?)
 * [Using The Brain Activity Monitor with FEAGI](#Using-the-Brain-Activity-Monitor-with-FEAGI)
-  * [What data can be visualized] (#What-data-can-be-visualized)
+  * [What data can be visualized](#What-data-can-be-visualized)
   * Launching and Loading Data into Grafana
-  * [Filtering Data] (#How-to-filter-the-data)
+  * [Filtering Data](#How-to-filter-the-data)
 * Customizing Dashboards
 * Troubleshooting
 
