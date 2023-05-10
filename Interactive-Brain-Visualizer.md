@@ -42,8 +42,8 @@ A voxel becomes green when clicked. To stimulate the green voxels, press the spa
 # Top Panel Functions
 * Genome: the name of the genome file you loaded
 * System Refresh Rate: the maximum rate at which the neurons are firing in the system
-* Cortical Area: Here you can look at all cortical areas. The add button allows you to create new cortical area. Please follow the tutorial here to learn about [how to create cortical areas] ().
-* Neuron Morphologies: Here you can find all the mapping rules. The add button allows you to create new mapping rules. Please follow the tutorial here to learn about [how to create neuron morphologies]().
+* Cortical Area: Here you can look at all cortical areas. The add button allows you to create new cortical area. Please follow the tutorial here to learn about [how to create cortical areas] (https://github.com/feagi/feagi/wiki/Tutorial-2:-Create-Artificial-Brains-Using-FEAGI#how-to-create-cortical-areas).
+* Neuron Morphologies: Here you can find all the mapping rules. The add button allows you to create new mapping rules. Please follow the tutorial here to learn about [how to create neuron morphologies](https://github.com/feagi/feagi/wiki/Tutorial-2:-Create-Artificial-Brains-Using-FEAGI#how-to-create-neuron-morphologies).
 
 # Neuron Parameters Definition
 
