@@ -27,7 +27,8 @@ The wiki will provide information for anyone interested in using the FEAGi platf
 * Contributing to the GUI
 * [Creating a Simulation Using ROS2 and Gazebo](https://github.com/feagi/feagi/wiki/Creating-a-Simulation-with-ROS2-and-Gazebo)
 
-
+## Creating Your Own Neuronal Circuits
+* [circuits](#circuits)  
 
 
 
