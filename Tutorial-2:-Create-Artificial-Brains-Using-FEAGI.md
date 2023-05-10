@@ -9,7 +9,7 @@ This tutorial will guide you to create the basic building blocks to create the a
 4. Set the location of your cortical area in the X, Y, Z section
    * Tip: use the scroll bar to visualize where your cortical area will be!
 5. Set the dimensions of your cortical area (W = Width, L = Length, D = Depth)
-6. Click "Add"
+6. Click "Add" to finish creation
 ## How to Create Neuron Morphologies
 1. click the add button next to "Neuron Morphologies"
 2. Name the new morphology by typing into "Morphology Name"
@@ -17,4 +17,5 @@ This tutorial will guide you to create the basic building blocks to create the a
    * [Vectors](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome#Neuron-Morphologies)
    * [Patterns](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome#Neuron-Morphologies)
    * Composite
+4. click "create" to finish creation
 
