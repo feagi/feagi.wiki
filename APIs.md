@@ -1,6 +1,6 @@
 # Overview
 * [Accessing the APIs](#Accessing-the-APIs)
-* [Using the APIs](#Using-the-APIs)
+* [Using the APIs](#How-to-Use-the-APIs)
 * API documentation
 
 # Accessing the APIs
