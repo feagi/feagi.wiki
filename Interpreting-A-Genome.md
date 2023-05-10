@@ -5,10 +5,10 @@
     * [Expression Parameters](#Expression-Parameters)
     * [Cortical ID](#Cortical-ID)
       * [Special Cortical IDs](#Special-Cortical-IDs)
-    * [Gene Classifier] (#Gene-Classifier)
-    * [Encoding ID] (#Encoding-ID)
-    * [Value Type] (#Value-Type)
-  * Examples
+    * [Gene Classifier](#Gene-Classifier)
+    * [Encoding ID](#Encoding-ID)
+    * [Value Type](#Value-Type)
+      * [Examples](#Examples)
 * [Neuron Morphologies](#Neuron-Morphologies)
 * Species
 
