@@ -8,7 +8,7 @@
     * [Gene Classifier](#Gene-Classifier)
     * [Encoding ID](#Encoding-ID)
     * [Value Type](#Value-Type)
-      * [Examples](#Examples)
+      * [Example](#Example)
 * [Neuron Morphologies](#Neuron-Morphologies)
 * Species
 
