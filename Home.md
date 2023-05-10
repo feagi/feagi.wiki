@@ -8,7 +8,8 @@ The wiki will provide information for anyone who is interested in using the FEAG
 * [Terminology](https://github.com/feagi/feagi/wiki/Terminology)
 # Getting Started
 * [Deployment Guide](https://github.com/feagi/feagi/wiki/Deployment)  
-* [Introductory Tutorials](https://github.com/feagi/feagi/wiki/Tutorials)  
+* [Introductory Tutorials](https://github.com/feagi/feagi/wiki/Tutorials) 
+  * [Tutorial 1: Getting started with FEAGI](https://github.com/feagi/feagi/wiki/Tutorials)  
 * [Using the APIs](https://github.com/feagi/feagi/wiki/APIs)  
 * [Interactive Brain Visualizer](https://github.com/feagi/feagi/wiki/Interactive-Brain-Visualizer)   
 * [Brain Visualization and Embodiment Tools](https://github.com/feagi/feagi/wiki/Tools)
