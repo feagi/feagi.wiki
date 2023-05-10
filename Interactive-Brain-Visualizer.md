@@ -1,7 +1,7 @@
 # Outline
 * [Overview](#Overview)
 * [Navigating The Brain Visualizer](#Navigating-The-Brain-Visualizer)
-* [What am I looking at?](#What-am-I-looking-at?)
+* [What am I looking at?](#what-am-I-looking-at?)
 * [Top Panel Functions](#Top-Panel-Functions)
 * [Parameters Definition](#Parameters-Definition)
 
