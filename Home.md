@@ -22,7 +22,7 @@ The wiki will provide information for anyone who is interested in using the FEAG
 * [Interpreting a Genome](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome)  
 * [Editing a genome](https://github.com/feagi/feagi/wiki/Editing-a-Genome)  
 * [Defining Synapses](https://github.com/feagi/feagi/wiki/Synaptic-Connectivity-Rules)  
-* Special Cortical Areas
+* [Special Cortical Areas](https://github.com/feagi/feagi/wiki/Special-Cortical-Areas)
 
 ## Developer's Guide
 * Contributing Guidelines
