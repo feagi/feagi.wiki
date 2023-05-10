@@ -4,7 +4,7 @@
 # Using the Platform
 * [Deployment Guide](https://github.com/feagi/feagi/wiki/Deployment)  
 * [Introductory Tutorials](https://github.com/feagi/feagi/wiki/Tutorials)  
-  * [Tutorial 1: Getting started with FEAGI](https://github.com/feagi/feagi/wiki/Tutorials)  
+  * [Tutorial 1: Getting Started With FEAGI](https://github.com/feagi/feagi/wiki/Tutorials)  
   * [Tutorial 2: Create Artificial Brains Using FEAGI](https://github.com/feagi/feagi/wiki/Tutorial-2:-Create-Artificial-Brains-Using-FEAGI)  
 * [Using the APIs](https://github.com/feagi/feagi/wiki/APIs)  
 * [Interactive Brain Visualizer](https://github.com/feagi/feagi/wiki/Interactive-Brain-Visualizer)  
