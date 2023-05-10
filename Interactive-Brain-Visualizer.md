@@ -2,7 +2,7 @@
 * [Overview](#Overview)
 * [Navigating The Brain Visualizer](#Navigating-The-Brain-Visualizer)
 * [What am I looking at?](#What-am-I-looking-at?)
-* [Menu Functions](#Menu-Functions)
+* [Top Panel Functions](#Top-Panel-Functions)
 * [Parameters Definition](#Parameters-Definition)
 
 # Overview
