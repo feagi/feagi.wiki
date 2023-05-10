@@ -14,7 +14,7 @@ This tutorial will guide you to create the basic building blocks to create the a
 1. click the add button next to "Neuron Morphologies"
 2. Name the new morphology by typing into "Morphology Name"
 3. Select the Morphology Type
-   *[Vectors](#Rule-Definition)
-   *[Patterns](#Rule-Definition)
+   * [Vectors](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome#Neuron-Morphologies)
+   * [Patterns](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome#Neuron-Morphologies)
    * Composite
 
