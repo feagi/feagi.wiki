@@ -46,26 +46,25 @@ A voxel becomes green when clicked. To stimulate the green voxels, press the spa
 
 # Parameters Definition
 
-
-
 Parameters | Definition
 -- | --
 Voxel Neuron Density | How many neurons are in one voxel
 Synaptic Attractivity | The percentage of synapses/connections that can be successfully formed
-Postsynaptic Potential (PSP) | How much the presynaptic/afferent neuron is going to change the membrane potential of the postsynaptic/efferent neuron by (neuroscience parallel: how much neurotransmitters will be released from the presynaptic neuron onto the postsynaptic neuron/how much of an influence is the presynaptic neuron going to exert on the postsynaptic neuron)
+Postsynaptic Potential (PSP) | How much the presynaptic/afferent neuron is going to change the membrane potential of the postsynaptic/efferent neuron by (neuroscience parallel: how many neurotransmitters will be released from the presynaptic neuron onto the postsynaptic neuron/how much of an influence is the presynaptic neuron going to exert on the postsynaptic neuron)
 PSP Max | The maximum PSP that the presynaptic neuron is going to exert on the postsynaptic neuron (neuroscience parallel: the maximum number of neurotransmitters that will be released onto the postsynaptic neuron)
-Plasticity Constant | How much the PSP will be increased by/how much the influence that the presynaptic neuron exerts on the membrane potential of postsynaptic neuron will increase (neuroscience parallel: after LTP, the synapse will be strengthend)
-Firing Threshold | The threshold at which the action potential is generated (result of incoming PSP)
+Plasticity Constant | How much PSP will be increased by/how much the influence that the presynaptic neuron exerts on the membrane potential of postsynaptic neuron will increase (neuroscience parallel: after LTP, the synapse will be strengthened)
+Firing Threshold | The threshold at which the action potential is generated (result of incoming PSP from the afferent neurons)
 Refractory Period | How many bursts that neuron will rest for after every action potential
 Leak Constant | How much the membrane potential will go down by (incoming PSP - leak constant = membrane potential)
-Leak Variability | The percentage of leak that will actually be
+Leak Variability | The percentage that the leak constant will vary by across neurons within the same cortical area (ex: leak constant = 100, leak variability = 20, ACTUAL leak across different neurons within the same cortical area = 100 ± 20 %)
 Threshold_inc | How much the firing threshold of neurons within the same cortical area will increase by (firing threshold will increase by the increment number you set) (application: measure intensity of a signal)
-Consecutive Fire Count | How many times the neuron will fire consecutively (related to snooze period)
-Snooze Period | How many times the neuron will rest for after firing consecutively (
-Degeneracy Constant |  
-PSP Uniformity | Whether if the PSP that the neuron will be sending are going to be distributed  (TRUE = the postsynaptic potential will be divided among the number of downstream destinations) (False = the postsynaptic potential you set will not be divided)
+Consecutive Fire Count | How many times the neuron will fire consecutively at once (related to snooze period)
+Snooze Period | How many times the neuron will rest for after firing consecutively (related to consecutive fire count)
+Degeneracy Constant | How much the PSP will go down by
+PSP Uniformity | Whether the PSP that the neuron will be sending are going to be distributed among the number of downstream destinations (TRUE = the postsynaptic potential (PSP) will not be divided) (FALSE = the postsynaptic potential (PSP) you set will be divided)
 Charge Accumulation | Whether the incoming PSP will accumulate in the neuron (TRUE = PSP will accumulate) (FALSE = if incoming PSP does not exceed firing threshold, it will not change the membrane threshold/will not accumulate)
 
 
 <br class="Apple-interchange-newline">
+
 
