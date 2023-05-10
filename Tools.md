@@ -1,5 +1,5 @@
 # [Godot]()
 # [Gazebo]()
-# [Grafana](https://github.com/Neuraville/feagi/wiki/Grafana)
+# [Grafana](Brain-Activity-Monitor)
 # [Stimulation]()
 # [Shock]()
