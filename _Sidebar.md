@@ -22,5 +22,5 @@
 ## Developer's Guide
 * [Creating a Simulation Using ROS2 and Gazebo](https://github.com/feagi/feagi/wiki/Creating-a-Simulation-with-ROS2-and-Gazebo)
 ## Physical Robot Tutorials
-## Creating Your Own Circuits
+## Creating Your Own Neuronal Circuits
 * [Circuits](https://github.com/feagi/feagi/wiki/Circuits)
