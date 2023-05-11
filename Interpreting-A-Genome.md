@@ -141,7 +141,8 @@ Rules are defined in the genome under `neuron_morphologies` in the format above.
 `patterns` allows for more customization. It matches voxels in the source cortical region to voxels in the destination using a combination of wild-cards and exact coordinates.  
 
 `Composite` allows for segmentation of information from a cortical area. You define a seed (the sampling frame). In pattern section, "C" stands for "choose" and S stands for "skip". The mapper is where you select what kind of projection do you want/how do you want the sampled information to be projected onto the next cortical area.
-       * For example, if you choose the seed/sampling frame to be 8 x 8 x 1, it will break down the information of a 64 x 64 x 1 cortical area into small chunks/squares of 8 x 8 x 1. If you set C = 1 and S = 0, it will sample every square of information. If you set C = 1 and S = 1, it will sample every other square of information, because it will always skip the next one (choose one and skip one). If you select the mapper to be "projector", it will project and fit the 8 x 8 x 1 information into the next cortical area with whatever size.
+
+* For example, if you choose the seed/sampling frame to be 8 x 8 x 1, it will break down the information of a 64 x 64 x 1 cortical area into small chunks/squares of 8 x 8 x 1. If you set C = 1 and S = 0, it will sample every square of information. If you set C = 1 and S = 1, it will sample every other square of information, because it will always skip the next one (choose one and skip one). If you select the mapper to be "projector", it will project and fit the 8 x 8 x 1 information into the next cortical area with whatever size.
 
 Wild-cards include `"*"` and `"?"`. `"*"` encompases all voxels for the specific coordinate; `"?"` matches voxels in said coordinate one-to-one from the source to the destination.  
 
