@@ -1,7 +1,7 @@
 These tutorials are intended to provide an introduction to some of the most important features in FEAGI. All tutorials assume you have already cloned the GitHub repository. If you haven't done that yet, please follow [these](Deployment-Guide) instructions.
 
 # Tutorial 2: Create Artificial Brains Using FEAGi
-This tutorial will guide you to create the basic building blocks to create the artificial brain using FEAGi
+This tutorial will guide you to design the basic building blocks that can be used to create the artificial brain using FEAGi
 ## How to Create Cortical Areas
 1. click the add button next to "Cortical Area"
 2. Select "Custom" for Cortical Area type
