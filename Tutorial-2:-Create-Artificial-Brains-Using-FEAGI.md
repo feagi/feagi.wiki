@@ -5,7 +5,8 @@ This tutorial will guide you to design the basic building blocks that can be use
 ## How to Create Cortical Areas
 1. click the add button next to "Cortical Area"
 2. Select "Custom" for Cortical Area type
-   * learn more about the other two types of cortical area [here](https://github.com/feagi/feagi/wiki/Special-Cortical-Areas)
+   * learn more about the other two types of cortical area (IPU and OPU) [here](https://github.com/feagi/feagi/wiki/Special-Cortical-Areas)
+
 3. Name your cortical area by typing into "Cortical Name"
 4. Set the location of your cortical area in the X, Y, Z section
    * Tip: use the scroll bar to visualize where your cortical area will be!
