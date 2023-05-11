@@ -9,7 +9,7 @@ This tutorial will guide you to design the basic building blocks that can be use
 
 3. Name your cortical area by typing into "Cortical Name"
 4. Set the location of your cortical area in the X, Y, Z section
-   * Tip: use the scroll bar to visualize where your cortical area will be!
+   * Tip: use the scroll bar to visualize where your cortical area will be in the space!
 5. Set the dimensions of your cortical area (W = Width, L = Length, D = Depth)
 6. Click "Add" to finish creation
 ## How to Create Neuron Morphologies
