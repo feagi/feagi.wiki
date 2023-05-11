@@ -18,6 +18,6 @@ This tutorial will guide you to design the basic building blocks that can be use
 3. Select the Morphology Type
    * [Vectors](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome#Neuron-Morphologies)
    * [Patterns](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome#Neuron-Morphologies)
-   * Composite
+   * [Composite](https://github.com/feagi/feagi/wiki/Interpreting-A-Genome#Neuron-Morphologies)
 4. click "create" to finish creation
 
