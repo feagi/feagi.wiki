@@ -135,9 +135,15 @@ Using the gene ID decoder above, we can determine that this is a non-evolvable, 
 }
 ```
 Rules are defined in the genome under `neuron_morphologies` in the format above.  
+
 `vectors` form simple connections from one cortical area to the other or within one cortical area. Assume we have a voxel at coordinate (x, y, z) in the source cortical area. When the `vectors` parameter is defined as [a, b, c], said voxel will form connection with the voxel at (x+a, y+b, z+c) in the destination cortical region.  
 
 `patterns` allows for more customization. It matches voxels in the source cortical region to voxels in the destination using a combination of wild-cards and exact coordinates.  
+
+`Composite` allows for segmentation of information from a cortical area. You define a seed (the sampling frame). In pattern section, 'C' stands for 
+C
+S if C=1, it chooses one seed
+
 Wild-cards include `"*"` and `"?"`. `"*"` encompases all voxels for the specific coordinate; `"?"` matches voxels in said coordinate one-to-one from the source to the destination.  
 
 Here are a few examples to further illustrate the power of patterns, assume we have voxel (1, 2, 3) in the source cortical region:  
