@@ -140,7 +140,7 @@ Rules are defined in the genome under `neuron_morphologies` in the format above.
 
 `patterns` allows for more customization. It matches voxels in the source cortical region to voxels in the destination using a combination of wild-cards and exact coordinates.  
 
-`Composite` allows for segmentation of information from a cortical area. You define a seed (the sampling frame). In pattern section, 'C' stands for 
+`Composite` allows for segmentation of information from a cortical area. You define a seed (the sampling frame). In pattern section, "C" stands for "choose" and S stands for "skip". For example, if you choose the seed/sampling frame to be 8 x 8 x 1, it will break down the information of a 64 x 64 x 1 cortical area into small chunks/squares of 8 x 8 x 1. If you set C=1 
 C
 S if C=1, it chooses one seed
 
