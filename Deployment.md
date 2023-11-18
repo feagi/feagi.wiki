@@ -55,7 +55,9 @@ In the command line/terminal run the following commands:
   
 ## 4. Launch the Brain Visualizer
 * To launch the application, open your browser and go to http://localhost:4000. You should see the playground launch page that looks like this:
-  ![BV](_static/BV.png)
+  
+![](https://github.com/feagi/feagi/blob/staging/_static/BV.png)
+
 
 * Then click on 'Genomes' in the top right corner, and after that, click on 'Default Genome', which looks like this:
 * 
