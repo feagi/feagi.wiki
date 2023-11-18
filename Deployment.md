@@ -60,10 +60,11 @@ In the command line/terminal run the following commands:
 
 
 * Then click on 'Genomes' in the top right corner, and after that, click on 'Default Genome', which looks like this:
-* 
-  ![genome](_static/default_and_custom_genome.png)
+![](https://github.com/feagi/feagi/blob/staging/_static/default_and_custom_genome.png)
+
 * You should see Brain Visualizer like this:
-  ![full_bv](_static/bv2.png)
+![](https://github.com/feagi/feagi/blob/staging/_static/bv2.png)
+
 
 ## 5. Stopping the Application
 Because the application is running in the background, please make sure to always make sure to stop the application when done. There are two ways to do this.
@@ -73,7 +74,8 @@ Because the application is running in the background, please make sure to always
 **or**
 
 2. Stop the containers in the docker desktop application. See the orange circle
-  ![stop_docker](_static/stop_docker.png)
+![](https://github.com/feagi/feagi/blob/staging/_static/stop_docker.png)
+
 
 # Troubleshooting
 This section displays errors that users have encountered when trying to install feagi. If you encounter an error not listed here,  please create an issue and we will do our best to help resolve it. Additionally, if you encounter any errors not listed here and you resolve them yourself, please add them here to help others.
@@ -83,12 +85,13 @@ This section displays errors that users have encountered when trying to install 
 If you encounter any of the following errors, please ensure that docker desktop is installed, launched, and running. These two errors were created when docker desktop was not yet installed or not launched. To launch docker desktop, follow the instructions listed under [Running Docker Desktop](#3.-Running-Docker-Desktop)
 1. `Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get "http://%!F(MISSING)var%!F(MISSING)run%!F(MISSING)docker.sock/v1.24/version": dial unix /var/run/docker.sock: connect: permission denied: driver not connecting`
 
-2. ![Screen Shot 2022-07-01 at 1 29 23 PM](https://user-images.githubusercontent.com/52722031/176945407-1b7f3770-d0b2-4cf5-bb40-62aa02f907e7.png)
+2. 
+![](https://user-images.githubusercontent.com/52722031/176945407-1b7f3770-d0b2-4cf5-bb40-62aa02f907e7.png)
+
 
 **To confirm docker desktop is running:**
 * On Mac:  Clicking on the docker icon in the top right corner of your screen and ensure that you see "Docker Desktop is running" 
-* 
-<img src="https://user-images.githubusercontent.com/52722031/176945111-016fbeae-5935-4d72-9ec3-20bba7803ee5.png"  width=40% height=40%>
+![](https://user-images.githubusercontent.com/52722031/176945111-016fbeae-5935-4d72-9ec3-20bba7803ee5.png)
 
 ### Errors encountered during running
 
