@@ -6,7 +6,7 @@ _Note: This tutorial assumes you have an active instance of FEAGI with the playg
 
 [TODO instructions for getting to BV from playground, load no genome]
 
-<img src="https://github.com/feagi/feagi/assets/127231771/c27e0d3b-1880-4e58-8be4-1b5b2d1a2a9e" width=50% height=50%>
+<img src="https://github.com/feagi/feagi/assets/127231771/c27e0d3b-1880-4e58-8be4-1b5b2d1a2a9e" width=100% height=100%>
 <br/><br/>
 On the top left, you will find the FEAGI toolbar:<br/>
 
