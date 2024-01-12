@@ -38,5 +38,5 @@ This page is intended to provide a list of terminologies and common terms used t
   translating the neuronal activities as part of a specific region of connectome to data packets so the output device 
   can process it.
 
-**Neuron Processing Unit (NPU)**
+**Neuron Processing Unit (NPU)** 
 * A software program designed to process all the operations associated with neuron firing across the entire connectome
