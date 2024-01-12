@@ -41,7 +41,7 @@ Click the change view button, and click the top option (the 3 boxes connected wi
 
 This opens up an alternative view of the same Genome, known as the **Circuit Builder** (CB), which allows you to easily visualize and create connections between cortical areas with ease:<br/>
 
-<img src="https://github.com/feagi/feagi/assets/127231771/877aa06b-a5fa-478f-9fe8-2745655411a3b" width=50% height=50%>
+<img src="https://github.com/feagi/feagi/assets/127231771/877aa06b-a5fa-478f-9fe8-2745655411a3b" width=100% height=100%>
 
 You can zoom in and out with the scroll wheel, and click the scroll wheel to pan.
 
