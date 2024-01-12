@@ -25,7 +25,7 @@ Lets go to the top left, go to 'Genomes' and load the 'Default' Genome:<br/>
 
 <br/><br/>
 And with that, we can see our system health is now in the green, and we see we have now loaded some cortical structures!
-<img src="https://github.com/feagi/feagi/assets/127231771/0a4cd5c6-c520-4def-9633-c5f09bb3f25c" width=50% height=50%>
+<img src="https://github.com/feagi/feagi/assets/127231771/0a4cd5c6-c520-4def-9633-c5f09bb3f25c" width=100% height=100%>
 
 
 # Using the FEAGI Toolbar
