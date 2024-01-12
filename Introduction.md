@@ -21,5 +21,5 @@ Here are some key highlights of the framework differentiating it from others:
 
 # Want to get started?
 - For users, click [here]
-- For those who wish to host their own FEAGI instance, click [here]
+- For those who wish to deploy their own FEAGI instance, click [here]
 - For those who wish to contribute for FEAGI, click [here]
