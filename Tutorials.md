@@ -11,7 +11,8 @@ This tutorial will detail everything needed to get feagi up and running. First w
 5. Open a browser and navigate to http://localhost:4000/
 6. After a few seconds, the GUI will appear 
 
-<img width="1680" alt="image" src="https://github.com/feagi/feagi/assets/26581495/5a95da68-a088-4a80-8da0-d4d5bd16b478" width=50% height=50%>
+<img width="1016" alt="image" src="https://github.com/feagi/feagi/assets/26581495/10926055-5024-41cc-90be-2c02607f5203" width=50% height=50%>
+
 
 ## Loading a genome
 1. From top menu, select Genomes.
