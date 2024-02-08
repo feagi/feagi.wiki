@@ -7,8 +7,8 @@ This tutorial will detail everything needed to get feagi up and running. First w
 2. In the command line, navigate to the feagi folder on your local device.
 3. Change the directory to the docker folder by executing the command ```cd docker```
 4. Create an instance of the application by running the command
-``` docker compose -f feagi.yml up -d ```
-5. Open a browser and navigate to http://localhost:3000/
+``` docker compose -f playground.yml up -d ```
+5. Open a browser and navigate to http://localhost:4000/
 6. After a few seconds, the GUI will appear 
 
 <img src="https://user-images.githubusercontent.com/26581495/182189232-4b5ecc2b-5130-42bb-a577-c4fd1dda02de.png"  width=50% height=50%>
