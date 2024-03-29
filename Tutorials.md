@@ -16,9 +16,11 @@ This tutorial will detail everything needed to get feagi up and running. First w
 
 ## Loading a genome
 1. From top menu, select Genomes.
-<img width="659" alt="image" src="https://github.com/feagi/feagi/assets/26581495/9843dbc8-6c83-4721-aac0-a265628c8ea9" width=50% height=50%>
 
-2. You will have the choice of starting from scratch using the barebones genome or uploading a previously downloaded one.  
+
+![image](https://github.com/feagi/feagi/assets/65916520/d3984ab3-3693-4892-8dcc-02f673c1e560)
+
+2. Barebone is a genome that starts from scratch. It's useful for people who want to build from the ground up. The Essential genome is essentially a default sample. It includes vision, motor functions, and the mapping between vision and motor. 
 
 
 ## Interacting with the artificial brain and the environment simulation
