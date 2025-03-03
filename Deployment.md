@@ -30,6 +30,10 @@ Click on each dependency for installation instructions
 
 
 # Deployment
+
+<details>
+  <summary>Deploy as a Docker container</summary>
+
 ## 1. Clone the repository to your machine
 * To open the CLI, follow the instructions for your operating system below:
   - Windows: Press `Windows Key` + R, then type "CMD"
@@ -75,6 +79,35 @@ Because the application is running in the background, please make sure to always
 
 2. Stop the containers in the docker desktop application. See the orange circle
 ![](https://github.com/feagi/feagi/blob/staging/_static/stop_docker.png)
+
+</details>
+
+<details>
+  <summary>Deploy as a stand-alone python application</summary>
+
+  This is the hidden content that appears when you expand the section.
+
+  - Item 1
+  - Item 2
+  - Item 3
+
+</details>
+
+<details>
+  <summary>Deploy as a cloud instant</summary>
+
+FEAGI can be deployed as a cloud instant using [Neurorobotics Studio](https://neurorobotics.studio/).
+
+1. Access Neurorobotics Studio at www.neurorobotics.studio
+2. Create a new experiment by clicking on "CREATE"
+3. Select a desirable embodiment for the artificial brain you are about to create
+4. Select a genome as a starting point
+5. Launch the experiment. 
+
+By following these steps a FEAGI instance will be created for you and you will be presented with the FEAGI brain visualizer UI. 
+
+</details>
+
 
 
 # Troubleshooting
