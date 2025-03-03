@@ -80,36 +80,6 @@ Because the application is running in the background, please make sure to always
 2. Stop the containers in the docker desktop application. See the orange circle
 ![](https://github.com/feagi/feagi/blob/staging/_static/stop_docker.png)
 
-</details>
-
-<details>
-  <summary>Deploy as a stand-alone python application</summary>
-
-  This is the hidden content that appears when you expand the section.
-
-  - Item 1
-  - Item 2
-  - Item 3
-
-</details>
-
-<details>
-  <summary>Deploy as a cloud instant</summary>
-
-FEAGI can be deployed as a cloud instant using [Neurorobotics Studio](https://neurorobotics.studio/).
-
-1. Access Neurorobotics Studio at www.neurorobotics.studio
-2. Create a new experiment by clicking on "CREATE"
-3. Select a desirable embodiment for the artificial brain you are about to create
-4. Select a genome as a starting point
-5. Launch the experiment. 
-
-By following these steps a FEAGI instance will be created for you and you will be presented with the FEAGI brain visualizer UI. 
-
-</details>
-
-
-
 # Troubleshooting
 This section displays errors that users have encountered when trying to install feagi. If you encounter an error not listed here,  please create an issue and we will do our best to help resolve it. Additionally, if you encounter any errors not listed here and you resolve them yourself, please add them here to help others.
 
@@ -129,3 +99,28 @@ If you encounter any of the following errors, please ensure that docker desktop 
 ### Errors encountered during running
 
 * If you receive an error indicating you have a port conflict, please follow [these](https://github.com/feagi/feagi/wiki/Customizing-the-Environment#port-mapping) instructions on how to override FEAGI's default port mappings.
+
+</details>
+
+<details>
+  <summary>Deploy as a stand-alone python application</summary>
+
+TBD
+
+</details>
+
+<details>
+  <summary>Deploy as a cloud instant</summary>
+
+FEAGI can be deployed as a cloud instant using [Neurorobotics Studio](https://neurorobotics.studio/).
+
+1. Access Neurorobotics Studio at www.neurorobotics.studio
+2. Create a new experiment by clicking on "CREATE"
+3. Select a desirable embodiment for the artificial brain you are about to create
+4. Select a genome as a starting point
+5. Launch the experiment. 
+
+By following these steps a FEAGI instance will be created for you and you will be presented with the FEAGI brain visualizer UI. 
+
+</details>
+
