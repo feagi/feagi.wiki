@@ -22,17 +22,15 @@ capabilities. All the needed software packages are containerized to provided a s
 * **Windows**: 10 or newest
 * **Linux**: Ubuntu (18.04) or newest
 
-### Dependencies
-Click on each dependency for installation instructions
-* **[Docker](https://docs.docker.com/get-docker/)**: Desktop 4.7.1+, Engine 20.10.14+, Compose v2.4.1+
-* **[Python](https://www.python.org/downloads/)**: 3.7+
-* **[Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)**: Latest
 
-
-# Deployment
+# Deployment Options
 
 <details>
   <summary>Deploy as a Docker container</summary>
+
+### Dependencies
+Click on each dependency for installation instructions
+* **[Docker](https://docs.docker.com/get-docker/)**: Desktop 4.7.1+, Engine 20.10.14+, Compose v2.4.1+
 
 ## 1. Clone the repository to your machine
 * To open the CLI, follow the instructions for your operating system below:
@@ -105,6 +103,11 @@ If you encounter any of the following errors, please ensure that docker desktop 
 <details>
   <summary>Deploy as a stand-alone python application</summary>
 
+### Dependencies
+Click on each dependency for installation instructions
+* **[Python](https://www.python.org/downloads/)**: 3.12+
+* **[Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)**: Latest
+
 **Note:** In this documentation, we use `python` to refer to Python 3. If your system requires `python3`, use `python3` instead `python` in the commands listed below.
 
 How to run FEAGI core services:
@@ -142,6 +145,9 @@ Please visit https://github.com/feagi/brain-visualizer for more details.
 
 <details>
   <summary>Deploy as a cloud instant</summary>
+
+### Dependencies
+- Access to internet
 
 FEAGI can be deployed as a cloud instant using [Neurorobotics Studio](https://neurorobotics.studio/).
 
