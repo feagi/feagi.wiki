@@ -125,12 +125,12 @@ pip install -r requirements.txt
 5. Navigate to /src directory
 6. Launch FEAGI
 ```
-python main.py
+python -m main
 ```
  
 Accessing FEAGI REST API:
 FEAGI is equipped with a full featured REST API that enables interacting with the platform. 
-Open a browser and open http://127.0.0.1:8000 to access API documentation.
+Open a browser and open http://127.0.0.1:8000/docs to access API documentation.
 
 Running brain visualizer:
 FEAGI brain visualizer is build using the Godot Game Engine. If you are running FEAGI as a stand along application, you can launch brain visualizer in the Godot Game Engine environment.
