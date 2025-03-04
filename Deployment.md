@@ -105,14 +105,14 @@ If you encounter any of the following errors, please ensure that docker desktop 
 <details>
   <summary>Deploy as a stand-alone python application</summary>
 
+**Note:** In this documentation, we use `python` to refer to Python 3. If your system requires `python3`, use `python3` instead `python` in the commands listed below.
+
 How to run FEAGI core services:
 
 1. Navigate to feagi directory
 2. Create a virtual environment:
 ```
 python -m venv venv
-or
-python3 -m venv venv
 ```
 3. Activate virtual environment
 ```
@@ -121,13 +121,11 @@ source ./venv/bin/activate
 4. Install requirements
 ```
 pip install -r requirements.txt
-or
-pip3 install -r requirements.txt
 ```
 5. Navigate to /src directory
 6. Launch FEAGI
 ```
-python3 main.py
+python main.py
 ```
  
 Accessing FEAGI REST API:
