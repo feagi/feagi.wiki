@@ -161,3 +161,69 @@ By following these steps a FEAGI instance will be created for you and you will b
 
 </details>
 
+# Troubleshooting section
+## Standalone Python Versions
+If you prefer to use your own Python version without upgrading, follow this guide to make it work with your version. Click the clipboard icon to copy the requirements, then paste them into the `requirements.txt` file and repeat the installation steps.
+
+<details>
+<summary>Python versions dropdown</summary>
+
+### 3.11.x and 3.12.x python
+```
+pip==24.1.2
+numpy==2.0.0
+watchdog==4.0.1
+pymongo==4.8.0
+influxdb_client==1.44.0
+psutil==5.8.0
+uvicorn==0.17.5
+fastapi==0.95.2
+pydantic==1.10.17
+python-multipart==0.0.5
+starlette==0.27.0
+requests==2.27.1
+lz4==4.3.3
+xxhash==3.4.1
+pyzmq==26.0.3
+zmq==0.0.0
+```
+### 3.9.x and 3.10.x python
+
+```
+numpy==2.2.0
+watchdog==2.1.5
+pymongo==3.11.2
+influxdb_client==1.18.0
+psutil==6.1.0
+uvicorn==0.17.5
+fastapi==0.75.0
+pydantic==1.9.0
+python-multipart==0.0.5
+starlette==0.17.1
+requests==2.27.1
+lz4==4.3.3
+xxhash==3.4.1
+pyzmq==22.3.0
+zmq==0.0.0
+```
+
+### 3.8.x python
+```
+pip==21.2.4
+numpy==1.19.5
+watchdog==2.1.5
+pymongo==3.11.2
+influxdb_client==1.18.0
+psutil==5.8.0
+uvicorn==0.17.5
+fastapi==0.75.0
+pydantic==1.9.0
+python-multipart==0.0.5
+starlette==0.17.1
+requests==2.27.1
+lz4==3.0.2+dfsg
+xxhash==3.4.1
+pyzmq==22.3.0
+zmq==0.0.0
+```
+</details>
