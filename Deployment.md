@@ -105,7 +105,40 @@ If you encounter any of the following errors, please ensure that docker desktop 
 <details>
   <summary>Deploy as a stand-alone python application</summary>
 
-TBD
+How to run FEAGI core services:
+
+1. Navigate to feagi directory
+2. Create a virtual environment:
+```
+python -m venv venv
+or
+python3 -m venv venv
+```
+3. Activate virtual environment
+```
+source ./venv/bin/activate
+```
+4. Install requirements
+```
+pip install -r requirements.txt
+or
+pip3 install -r requirements.txt
+```
+5. Navigate to /src directory
+6. Launch FEAGI
+```
+python3 main.py
+```
+ 
+Accessing FEAGI REST API:
+FEAGI is equipped with a full featured REST API that enables interacting with the platform. 
+Open a browser and open http://127.0.0.1:8000 to access API documentation.
+
+Running brain visualizer:
+FEAGI brain visualizer is build using the Godot Game Engine. If you are running FEAGI as a stand along application, you can launch brain visualizer in the Godot Game Engine environment.
+
+Please visit https://github.com/feagi/brain-visualizer for more details. 
+
 
 </details>
 
