@@ -186,6 +186,7 @@ lz4==4.3.3
 xxhash==3.4.1
 pyzmq==26.0.3
 zmq==0.0.0
+sympy==1.13.3
 ```
 ### 3.9.x and 3.10.x python
 
@@ -205,6 +206,7 @@ lz4==4.3.3
 xxhash==3.4.1
 pyzmq==22.3.0
 zmq==0.0.0
+sympy==1.13.3
 ```
 
 ### 3.8.x python
@@ -225,5 +227,6 @@ lz4==3.0.2+dfsg
 xxhash==3.4.1
 pyzmq==22.3.0
 zmq==0.0.0
+sympy==1.13.3
 ```
 </details>
