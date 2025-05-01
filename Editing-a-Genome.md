@@ -1,0 +1,1 @@
+Genome is stored as a JSON file and could be edited using any IDE supporting JSON format or programmatically. FEAGI provides the Brain Visualizer user interface where a 3D and 2D environment is made available to the user to perform edits to the genome as a preferred method.
